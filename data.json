@@ -4,10 +4,10 @@
     "Pos": "C",
     "Cost": 1.0,
     "G": 23,
-    "TotalV": 1.41,
+    "TotalV": 1.42,
     "Stats": {
       "pts_v": 1.0,
-      "m3_v": 1.41,
+      "m3_v": 1.42,
       "reb_v": 2.2,
       "ast_v": 12.3,
       "stl_v": 3.0,
@@ -23,10 +23,10 @@
     "Pos": "PG",
     "Cost": 1.0,
     "G": 21,
-    "TotalV": 0.82,
+    "TotalV": 0.83,
     "Stats": {
       "pts_v": 2.0,
-      "m3_v": 0.82,
+      "m3_v": 0.83,
       "reb_v": 4.6,
       "ast_v": 6.8,
       "stl_v": 7.9,
@@ -38,40 +38,59 @@
     "locked": false
   },
   {
-    "Name": "Stephen Curry",
-    "Pos": "PG",
+    "Name": "Nikola Jokic",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 12,
-    "TotalV": 0.81,
+    "G": 23,
+    "TotalV": 0.8,
     "Stats": {
       "pts_v": 3.0,
-      "m3_v": 0.81,
-      "reb_v": 12.0,
-      "ast_v": 4.8,
-      "stl_v": 3.3,
-      "blk_v": 4.0,
-      "fg_v": 0.9,
-      "ft_v": 0.2,
-      "to_v": 0.515
+      "m3_v": 0.8,
+      "reb_v": 1.3,
+      "ast_v": 10.7,
+      "stl_v": 8.9,
+      "blk_v": 1.5,
+      "fg_v": 0.8,
+      "ft_v": 0.531,
+      "to_v": 0.895
     },
     "locked": false
   },
   {
-    "Name": "Nikola Jokic",
-    "Pos": "C",
+    "Name": "Stephen Curry",
+    "Pos": "PG",
     "Cost": 1.0,
-    "G": 22,
-    "TotalV": 0.81,
+    "G": 13,
+    "TotalV": 0.75,
     "Stats": {
       "pts_v": 4.0,
-      "m3_v": 0.81,
-      "reb_v": 1.4,
-      "ast_v": 10.9,
-      "stl_v": 8.9,
-      "blk_v": 1.5,
-      "fg_v": 0.9,
-      "ft_v": 0.527,
-      "to_v": 0.894
+      "m3_v": 0.75,
+      "reb_v": 13.0,
+      "ast_v": 4.7,
+      "stl_v": 3.4,
+      "blk_v": 3.8,
+      "fg_v": 0.8,
+      "ft_v": 0.2,
+      "to_v": 0.519
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jamal Murray",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 22,
+    "TotalV": 0.69,
+    "Stats": {
+      "pts_v": 5.0,
+      "m3_v": 0.69,
+      "reb_v": 3.1,
+      "ast_v": 4.5,
+      "stl_v": 5.3,
+      "blk_v": 1.3,
+      "fg_v": 1.0,
+      "ft_v": 0.507,
+      "to_v": 0.892
     },
     "locked": false
   },
@@ -82,7 +101,7 @@
     "G": 22,
     "TotalV": 0.67,
     "Stats": {
-      "pts_v": 5.0,
+      "pts_v": 6.0,
       "m3_v": 0.67,
       "reb_v": 1.5,
       "ast_v": 6.5,
@@ -95,40 +114,40 @@
     "locked": false
   },
   {
-    "Name": "Jamal Murray",
-    "Pos": "PG",
+    "Name": "Anthony Davis",
+    "Pos": "PF",
     "Cost": 1.0,
-    "G": 21,
-    "TotalV": 0.65,
+    "G": 22,
+    "TotalV": 0.57,
     "Stats": {
-      "pts_v": 6.0,
-      "m3_v": 0.65,
-      "reb_v": 3.0,
-      "ast_v": 4.4,
-      "stl_v": 5.3,
-      "blk_v": 1.3,
-      "fg_v": 1.0,
-      "ft_v": 0.501,
-      "to_v": 0.896
+      "pts_v": 7.0,
+      "m3_v": 0.57,
+      "reb_v": 0.6,
+      "ast_v": 10.8,
+      "stl_v": 2.5,
+      "blk_v": 1.2,
+      "fg_v": 1.5,
+      "ft_v": 0.527,
+      "to_v": 0.809
     },
     "locked": false
   },
   {
-    "Name": "Anthony Davis",
-    "Pos": "PF",
+    "Name": "Kawhi Leonard",
+    "Pos": "SF",
     "Cost": 1.0,
-    "G": 21,
-    "TotalV": 0.56,
+    "G": 2,
+    "TotalV": 0.54,
     "Stats": {
-      "pts_v": 7.0,
-      "m3_v": 0.56,
-      "reb_v": 0.7,
-      "ast_v": 10.8,
-      "stl_v": 2.6,
-      "blk_v": 1.1,
-      "fg_v": 1.5,
-      "ft_v": 0.53,
-      "to_v": 0.812
+      "pts_v": 8.0,
+      "m3_v": 0.54,
+      "reb_v": 2.0,
+      "ast_v": 2.0,
+      "stl_v": 7.5,
+      "blk_v": 1.5,
+      "fg_v": 3.5,
+      "ft_v": 0.5,
+      "to_v": 0.324
     },
     "locked": false
   },
@@ -139,7 +158,7 @@
     "G": 4,
     "TotalV": 0.53,
     "Stats": {
-      "pts_v": 8.0,
+      "pts_v": 9.0,
       "m3_v": 0.53,
       "reb_v": 4.0,
       "ast_v": 4.5,
@@ -148,25 +167,6 @@
       "fg_v": 2.0,
       "ft_v": 0.8,
       "to_v": 0.481
-    },
-    "locked": false
-  },
-  {
-    "Name": "Kawhi Leonard",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 2,
-    "TotalV": 0.52,
-    "Stats": {
-      "pts_v": 9.0,
-      "m3_v": 0.52,
-      "reb_v": 2.0,
-      "ast_v": 2.0,
-      "stl_v": 7.5,
-      "blk_v": 1.5,
-      "fg_v": 3.5,
-      "ft_v": 0.5,
-      "to_v": 0.324
     },
     "locked": false
   },
@@ -193,18 +193,18 @@
     "Name": "Karl-Anthony Towns",
     "Pos": "C",
     "Cost": 1.0,
-    "G": 22,
-    "TotalV": 0.45,
+    "G": 23,
+    "TotalV": 0.44,
     "Stats": {
       "pts_v": 11.0,
-      "m3_v": 0.45,
-      "reb_v": 2.0,
-      "ast_v": 13.1,
-      "stl_v": 4.3,
-      "blk_v": 1.0,
+      "m3_v": 0.44,
+      "reb_v": 1.9,
+      "ast_v": 13.2,
+      "stl_v": 4.1,
+      "blk_v": 0.9,
       "fg_v": 0.9,
-      "ft_v": 0.54,
-      "to_v": 14.6
+      "ft_v": 0.541,
+      "to_v": 14.5
     },
     "locked": false
   },
@@ -232,10 +232,10 @@
     "Pos": "C",
     "Cost": 1.0,
     "G": 3,
-    "TotalV": 0.42,
+    "TotalV": 0.43,
     "Stats": {
       "pts_v": 13.0,
-      "m3_v": 0.42,
+      "m3_v": 0.43,
       "reb_v": 3.0,
       "ast_v": 12.0,
       "stl_v": 0.7,
@@ -251,10 +251,10 @@
     "Pos": "PG",
     "Cost": 1.0,
     "G": 23,
-    "TotalV": 0.36,
+    "TotalV": 0.37,
     "Stats": {
       "pts_v": 14.0,
-      "m3_v": 0.36,
+      "m3_v": 0.37,
       "reb_v": 2.4,
       "ast_v": 4.3,
       "stl_v": 5.3,
@@ -288,18 +288,18 @@
     "Name": "Tyrese Maxey",
     "Pos": "PG",
     "Cost": 1.0,
-    "G": 24,
-    "TotalV": 0.34,
+    "G": 25,
+    "TotalV": 0.35,
     "Stats": {
-      "pts_v": 0.34,
-      "m3_v": 2.1,
-      "reb_v": 3.5,
-      "ast_v": 5.6,
-      "stl_v": 1.2,
+      "pts_v": 0.35,
+      "m3_v": 2.0,
+      "reb_v": 3.4,
+      "ast_v": 5.4,
+      "stl_v": 1.3,
       "blk_v": 0.5,
       "fg_v": 0.462,
-      "ft_v": 0.898,
-      "to_v": 7.0
+      "ft_v": 0.892,
+      "to_v": 7.4
     },
     "locked": false
   },
@@ -323,70 +323,13 @@
     "locked": false
   },
   {
-    "Name": "Jaden McDaniels",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": 0.28,
-    "Stats": {
-      "pts_v": 0.28,
-      "m3_v": 1.6,
-      "reb_v": 6.5,
-      "ast_v": 3.8,
-      "stl_v": 1.5,
-      "blk_v": 0.9,
-      "fg_v": 0.526,
-      "ft_v": 13.4,
-      "to_v": 0.84
-    },
-    "locked": false
-  },
-  {
-    "Name": "Bam Adebayo",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": 0.27,
-    "Stats": {
-      "pts_v": 0.27,
-      "m3_v": 1.0,
-      "reb_v": 8.4,
-      "ast_v": 3.7,
-      "stl_v": 1.8,
-      "blk_v": 0.7,
-      "fg_v": 0.523,
-      "ft_v": 12.5,
-      "to_v": 0.731
-    },
-    "locked": false
-  },
-  {
-    "Name": "Dyson Daniels",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": 0.27,
-    "Stats": {
-      "pts_v": 0.27,
-      "m3_v": 9.8,
-      "reb_v": 0.4,
-      "ast_v": 8.1,
-      "stl_v": 5.6,
-      "blk_v": 2.8,
-      "fg_v": 0.3,
-      "ft_v": 0.5,
-      "to_v": 8.5
-    },
-    "locked": false
-  },
-  {
     "Name": "Jayson Tatum",
     "Pos": "PF",
     "Cost": 1.0,
     "G": 22,
-    "TotalV": 0.27,
+    "TotalV": 0.28,
     "Stats": {
-      "pts_v": 0.27,
+      "pts_v": 0.28,
       "m3_v": 2.8,
       "reb_v": 7.2,
       "ast_v": 6.7,
@@ -399,40 +342,78 @@
     "locked": false
   },
   {
-    "Name": "Giannis Antetokounmpo",
-    "Pos": "PF",
+    "Name": "Donovan Mitchell",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 21,
+    "G": 24,
     "TotalV": 0.26,
     "Stats": {
       "pts_v": 0.26,
-      "m3_v": 0.5,
-      "reb_v": 12.4,
+      "m3_v": 2.6,
+      "reb_v": 4.5,
       "ast_v": 5.1,
-      "stl_v": 1.0,
-      "blk_v": 1.2,
-      "fg_v": 0.605,
-      "ft_v": 0.634,
-      "to_v": 9.2
+      "stl_v": 1.5,
+      "blk_v": 0.5,
+      "fg_v": 0.494,
+      "ft_v": 0.795,
+      "to_v": 5.5
     },
     "locked": false
   },
   {
-    "Name": "Donovan Mitchell",
+    "Name": "Dyson Daniels",
     "Pos": "SG",
     "Cost": 1.0,
-    "G": 23,
+    "G": 24,
+    "TotalV": 0.25,
+    "Stats": {
+      "pts_v": 0.25,
+      "m3_v": 9.5,
+      "reb_v": 0.4,
+      "ast_v": 8.0,
+      "stl_v": 5.5,
+      "blk_v": 2.9,
+      "fg_v": 0.3,
+      "ft_v": 0.488,
+      "to_v": 8.5
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jaden McDaniels",
+    "Pos": "PF",
+    "Cost": 1.0,
+    "G": 25,
     "TotalV": 0.24,
     "Stats": {
       "pts_v": 0.24,
-      "m3_v": 2.4,
-      "reb_v": 4.5,
-      "ast_v": 5.2,
+      "m3_v": 1.6,
+      "reb_v": 6.4,
+      "ast_v": 3.8,
       "stl_v": 1.5,
-      "blk_v": 0.5,
-      "fg_v": 0.488,
-      "ft_v": 0.798,
-      "to_v": 5.6
+      "blk_v": 0.8,
+      "fg_v": 0.527,
+      "ft_v": 13.2,
+      "to_v": 0.84
+    },
+    "locked": false
+  },
+  {
+    "Name": "Bam Adebayo",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": 0.24,
+    "Stats": {
+      "pts_v": 0.24,
+      "m3_v": 0.9,
+      "reb_v": 8.6,
+      "ast_v": 3.7,
+      "stl_v": 1.7,
+      "blk_v": 0.7,
+      "fg_v": 0.517,
+      "ft_v": 12.3,
+      "to_v": 0.735
     },
     "locked": false
   },
@@ -456,19 +437,38 @@
     "locked": false
   },
   {
-    "Name": "Donovan Clingan",
-    "Pos": "C",
+    "Name": "Giannis Antetokounmpo",
+    "Pos": "PF",
     "Cost": 1.0,
-    "G": 24,
+    "G": 22,
     "TotalV": 0.22,
     "Stats": {
       "pts_v": 0.22,
+      "m3_v": 0.5,
+      "reb_v": 12.6,
+      "ast_v": 5.2,
+      "stl_v": 1.0,
+      "blk_v": 1.2,
+      "fg_v": 0.603,
+      "ft_v": 0.622,
+      "to_v": 9.1
+    },
+    "locked": false
+  },
+  {
+    "Name": "Donovan Clingan",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 25,
+    "TotalV": 0.2,
+    "Stats": {
+      "pts_v": 0.2,
       "m3_v": 11.3,
       "reb_v": 0.9,
-      "ast_v": 11.1,
-      "stl_v": 2.1,
+      "ast_v": 11.2,
+      "stl_v": 2.2,
       "blk_v": 0.5,
-      "fg_v": 2.2,
+      "fg_v": 2.1,
       "ft_v": 0.558,
       "to_v": 8.3
     },
@@ -478,18 +478,18 @@
     "Name": "Franz Wagner",
     "Pos": "SF",
     "Cost": 1.0,
-    "G": 22,
-    "TotalV": 0.17,
+    "G": 23,
+    "TotalV": 0.18,
     "Stats": {
-      "pts_v": 0.17,
+      "pts_v": 0.18,
       "m3_v": 1.1,
-      "reb_v": 7.0,
-      "ast_v": 7.8,
+      "reb_v": 6.7,
+      "ast_v": 7.7,
       "stl_v": 1.1,
       "blk_v": 0.4,
-      "fg_v": 0.472,
-      "ft_v": 0.852,
-      "to_v": 6.1
+      "fg_v": 0.476,
+      "ft_v": 0.856,
+      "to_v": 6.0
     },
     "locked": false
   },
@@ -517,9 +517,9 @@
     "Pos": "C",
     "Cost": 1.0,
     "G": 23,
-    "TotalV": 0.16,
+    "TotalV": 0.17,
     "Stats": {
-      "pts_v": 0.16,
+      "pts_v": 0.17,
       "m3_v": 13.0,
       "reb_v": 0.0,
       "ast_v": 11.2,
@@ -570,6 +570,25 @@
     "locked": false
   },
   {
+    "Name": "Cedric Coward",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 25,
+    "TotalV": 0.16,
+    "Stats": {
+      "pts_v": 0.16,
+      "m3_v": 2.4,
+      "reb_v": 8.1,
+      "ast_v": 3.4,
+      "stl_v": 1.3,
+      "blk_v": 0.5,
+      "fg_v": 0.462,
+      "ft_v": 12.5,
+      "to_v": 0.836
+    },
+    "locked": false
+  },
+  {
     "Name": "Kyrie Irving",
     "Pos": "SG",
     "Cost": 1.0,
@@ -585,44 +604,6 @@
       "fg_v": 0.425,
       "ft_v": 0.882,
       "to_v": 3.6
-    },
-    "locked": false
-  },
-  {
-    "Name": "Devin Booker",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": 0.14,
-    "Stats": {
-      "pts_v": 0.14,
-      "m3_v": 2.0,
-      "reb_v": 2.8,
-      "ast_v": 5.3,
-      "stl_v": 1.0,
-      "blk_v": 0.3,
-      "fg_v": 0.459,
-      "ft_v": 0.911,
-      "to_v": 6.8
-    },
-    "locked": false
-  },
-  {
-    "Name": "VJ Edgecombe",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": 0.14,
-    "Stats": {
-      "pts_v": 0.14,
-      "m3_v": 13.8,
-      "reb_v": 1.7,
-      "ast_v": 5.9,
-      "stl_v": 4.5,
-      "blk_v": 1.5,
-      "fg_v": 0.5,
-      "ft_v": 0.456,
-      "to_v": 11.7
     },
     "locked": false
   },
@@ -646,21 +627,21 @@
     "locked": false
   },
   {
-    "Name": "Cedric Coward",
+    "Name": "VJ Edgecombe",
     "Pos": "SG",
     "Cost": 1.0,
-    "G": 24,
+    "G": 25,
     "TotalV": 0.13,
     "Stats": {
       "pts_v": 0.13,
-      "m3_v": 2.3,
-      "reb_v": 8.0,
-      "ast_v": 3.3,
-      "stl_v": 1.3,
-      "blk_v": 0.5,
-      "fg_v": 0.461,
-      "ft_v": 12.3,
-      "to_v": 0.828
+      "m3_v": 13.6,
+      "reb_v": 1.6,
+      "ast_v": 5.8,
+      "stl_v": 4.6,
+      "blk_v": 1.6,
+      "fg_v": 0.5,
+      "ft_v": 0.451,
+      "to_v": 11.7
     },
     "locked": false
   },
@@ -669,9 +650,9 @@
     "Pos": "PF",
     "Cost": 1.0,
     "G": 20,
-    "TotalV": 0.12,
+    "TotalV": 0.13,
     "Stats": {
-      "pts_v": 0.12,
+      "pts_v": 0.13,
       "m3_v": 3.0,
       "reb_v": 5.3,
       "ast_v": 3.9,
@@ -703,40 +684,78 @@
     "locked": false
   },
   {
-    "Name": "Joel Embiid",
-    "Pos": "C",
+    "Name": "Kyshawn George",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 18,
-    "TotalV": 0.11,
+    "G": 25,
+    "TotalV": 0.1,
     "Stats": {
-      "pts_v": 0.11,
-      "m3_v": 0.5,
-      "reb_v": 9.0,
+      "pts_v": 0.1,
+      "m3_v": 2.6,
+      "reb_v": 4.8,
       "ast_v": 4.5,
-      "stl_v": 1.0,
-      "blk_v": 1.1,
-      "fg_v": 0.396,
-      "ft_v": 0.878,
-      "to_v": 8.2
+      "stl_v": 0.9,
+      "blk_v": 1.3,
+      "fg_v": 0.471,
+      "ft_v": 13.9,
+      "to_v": 0.791
     },
     "locked": false
   },
   {
-    "Name": "LeBron James",
-    "Pos": "SF",
+    "Name": "Joel Embiid",
+    "Pos": "C",
     "Cost": 1.0,
     "G": 19,
     "TotalV": 0.1,
     "Stats": {
       "pts_v": 0.1,
-      "m3_v": 1.5,
-      "reb_v": 6.8,
-      "ast_v": 6.5,
+      "m3_v": 0.5,
+      "reb_v": 9.1,
+      "ast_v": 4.5,
       "stl_v": 1.0,
-      "blk_v": 0.5,
-      "fg_v": 0.512,
-      "ft_v": 13.2,
-      "to_v": 0.746
+      "blk_v": 1.1,
+      "fg_v": 0.392,
+      "ft_v": 14.9,
+      "to_v": 0.877
+    },
+    "locked": false
+  },
+  {
+    "Name": "O.G. Anunoby",
+    "Pos": "PF",
+    "Cost": 1.0,
+    "G": 19,
+    "TotalV": 0.1,
+    "Stats": {
+      "pts_v": 0.1,
+      "m3_v": 2.2,
+      "reb_v": 5.6,
+      "ast_v": 2.1,
+      "stl_v": 1.4,
+      "blk_v": 1.0,
+      "fg_v": 0.402,
+      "ft_v": 12.1,
+      "to_v": 0.87
+    },
+    "locked": false
+  },
+  {
+    "Name": "Miles Bridges",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": 0.09,
+    "Stats": {
+      "pts_v": 0.09,
+      "m3_v": 14.4,
+      "reb_v": 1.6,
+      "ast_v": 6.8,
+      "stl_v": 3.0,
+      "blk_v": 1.0,
+      "fg_v": 0.5,
+      "ft_v": 0.491,
+      "to_v": 11.3
     },
     "locked": false
   },
@@ -744,37 +763,18 @@
     "Name": "Christian Braun",
     "Pos": "SG",
     "Cost": 1.0,
-    "G": 21,
+    "G": 22,
     "TotalV": 0.09,
     "Stats": {
       "pts_v": 0.09,
-      "m3_v": 13.1,
-      "reb_v": 1.6,
-      "ast_v": 4.5,
-      "stl_v": 2.7,
-      "blk_v": 1.8,
+      "m3_v": 13.4,
+      "reb_v": 1.7,
+      "ast_v": 4.4,
+      "stl_v": 2.6,
+      "blk_v": 1.7,
       "fg_v": 0.4,
-      "ft_v": 0.498,
+      "ft_v": 0.502,
       "to_v": 10.1
-    },
-    "locked": false
-  },
-  {
-    "Name": "Kyshawn George",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": 0.08,
-    "Stats": {
-      "pts_v": 0.08,
-      "m3_v": 2.6,
-      "reb_v": 4.7,
-      "ast_v": 4.5,
-      "stl_v": 0.8,
-      "blk_v": 1.3,
-      "fg_v": 0.478,
-      "ft_v": 14.0,
-      "to_v": 0.778
     },
     "locked": false
   },
@@ -783,9 +783,9 @@
     "Pos": "PF",
     "Cost": 1.0,
     "G": 24,
-    "TotalV": 0.08,
+    "TotalV": 0.09,
     "Stats": {
-      "pts_v": 0.08,
+      "pts_v": 0.09,
       "m3_v": 2.4,
       "reb_v": 6.2,
       "ast_v": 1.9,
@@ -798,21 +798,40 @@
     "locked": false
   },
   {
+    "Name": "Devin Booker",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": 0.09,
+    "Stats": {
+      "pts_v": 0.09,
+      "m3_v": 2.0,
+      "reb_v": 2.7,
+      "ast_v": 5.2,
+      "stl_v": 1.0,
+      "blk_v": 0.3,
+      "fg_v": 0.457,
+      "ft_v": 0.898,
+      "to_v": 7.0
+    },
+    "locked": false
+  },
+  {
     "Name": "Moussa Diabate",
     "Pos": "C",
     "Cost": 1.0,
-    "G": 19,
+    "G": 20,
     "TotalV": 0.08,
     "Stats": {
       "pts_v": 0.08,
-      "m3_v": 10.5,
+      "m3_v": 10.6,
       "reb_v": 0.0,
       "ast_v": 10.4,
       "stl_v": 2.4,
       "blk_v": 1.3,
       "fg_v": 0.9,
-      "ft_v": 0.65,
-      "to_v": 6.3
+      "ft_v": 0.648,
+      "to_v": 6.4
     },
     "locked": false
   },
@@ -836,13 +855,32 @@
     "locked": false
   },
   {
+    "Name": "LeBron James",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 20,
+    "TotalV": 0.08,
+    "Stats": {
+      "pts_v": 0.08,
+      "m3_v": 1.6,
+      "reb_v": 6.7,
+      "ast_v": 6.5,
+      "stl_v": 1.0,
+      "blk_v": 0.6,
+      "fg_v": 0.511,
+      "ft_v": 13.1,
+      "to_v": 0.73
+    },
+    "locked": false
+  },
+  {
     "Name": "Cameron Boozer",
     "Pos": "PF",
     "Cost": 1.0,
     "G": 16,
-    "TotalV": 0.07,
+    "TotalV": 0.08,
     "Stats": {
-      "pts_v": 0.07,
+      "pts_v": 0.08,
       "m3_v": 1.8,
       "reb_v": 9.2,
       "ast_v": 5.3,
@@ -855,40 +893,40 @@
     "locked": false
   },
   {
-    "Name": "O.G. Anunoby",
-    "Pos": "PF",
+    "Name": "Desmond Bane",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 18,
+    "G": 22,
     "TotalV": 0.07,
     "Stats": {
       "pts_v": 0.07,
-      "m3_v": 1.9,
-      "reb_v": 5.5,
-      "ast_v": 2.2,
-      "stl_v": 1.4,
-      "blk_v": 1.0,
-      "fg_v": 0.401,
-      "ft_v": 11.8,
-      "to_v": 0.87
+      "m3_v": 4.1,
+      "reb_v": 3.6,
+      "ast_v": 3.0,
+      "stl_v": 1.0,
+      "blk_v": 0.5,
+      "fg_v": 0.432,
+      "ft_v": 14.3,
+      "to_v": 0.864
     },
     "locked": false
   },
   {
-    "Name": "Dominick Barlow",
-    "Pos": "SF",
+    "Name": "Ayo Dosunmu",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 7,
-    "TotalV": 0.07,
+    "G": 26,
+    "TotalV": 0.06,
     "Stats": {
-      "pts_v": 0.07,
-      "m3_v": 7.0,
-      "reb_v": 10.7,
-      "ast_v": 0.1,
-      "stl_v": 5.9,
-      "blk_v": 0.7,
-      "fg_v": 1.0,
-      "ft_v": 1.3,
-      "to_v": 0.692
+      "pts_v": 0.06,
+      "m3_v": 2.2,
+      "reb_v": 4.1,
+      "ast_v": 3.7,
+      "stl_v": 1.3,
+      "blk_v": 0.3,
+      "fg_v": 0.507,
+      "ft_v": 13.9,
+      "to_v": 0.862
     },
     "locked": false
   },
@@ -912,59 +950,21 @@
     "locked": false
   },
   {
-    "Name": "Trae Young",
+    "Name": "Davion Mitchell",
     "Pos": "PG",
     "Cost": 1.0,
     "G": 24,
     "TotalV": 0.06,
     "Stats": {
       "pts_v": 0.06,
-      "m3_v": 2.4,
-      "reb_v": 2.7,
-      "ast_v": 9.1,
+      "m3_v": 2.2,
+      "reb_v": 2.3,
+      "ast_v": 8.6,
       "stl_v": 1.2,
-      "blk_v": 0.2,
-      "fg_v": 0.398,
-      "ft_v": 12.3,
-      "to_v": 0.85
-    },
-    "locked": false
-  },
-  {
-    "Name": "Desmond Bane",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": 0.05,
-    "Stats": {
-      "pts_v": 0.05,
-      "m3_v": 4.1,
-      "reb_v": 3.6,
-      "ast_v": 3.0,
-      "stl_v": 1.0,
-      "blk_v": 0.4,
-      "fg_v": 0.428,
-      "ft_v": 14.6,
-      "to_v": 0.865
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jalen Smith",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 20,
-    "TotalV": 0.05,
-    "Stats": {
-      "pts_v": 0.05,
-      "m3_v": 13.8,
-      "reb_v": 2.2,
-      "ast_v": 7.5,
-      "stl_v": 2.3,
-      "blk_v": 0.6,
-      "fg_v": 1.0,
-      "ft_v": 0.523,
-      "to_v": 9.9
+      "blk_v": 0.5,
+      "fg_v": 0.504,
+      "ft_v": 11.7,
+      "to_v": 0.721
     },
     "locked": false
   },
@@ -988,21 +988,21 @@
     "locked": false
   },
   {
-    "Name": "Ayo Dosunmu",
-    "Pos": "SG",
+    "Name": "Jalen Smith",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 25,
+    "G": 20,
     "TotalV": 0.05,
     "Stats": {
       "pts_v": 0.05,
-      "m3_v": 2.2,
-      "reb_v": 4.2,
-      "ast_v": 3.5,
-      "stl_v": 1.3,
-      "blk_v": 0.4,
-      "fg_v": 0.506,
-      "ft_v": 13.9,
-      "to_v": 0.865
+      "m3_v": 13.8,
+      "reb_v": 2.2,
+      "ast_v": 7.5,
+      "stl_v": 2.3,
+      "blk_v": 0.6,
+      "fg_v": 1.0,
+      "ft_v": 0.523,
+      "to_v": 9.9
     },
     "locked": false
   },
@@ -1026,40 +1026,21 @@
     "locked": false
   },
   {
-    "Name": "Davion Mitchell",
+    "Name": "Trae Young",
     "Pos": "PG",
     "Cost": 1.0,
-    "G": 23,
-    "TotalV": 0.05,
-    "Stats": {
-      "pts_v": 0.05,
-      "m3_v": 2.2,
-      "reb_v": 2.4,
-      "ast_v": 8.7,
-      "stl_v": 1.2,
-      "blk_v": 0.5,
-      "fg_v": 0.508,
-      "ft_v": 11.6,
-      "to_v": 0.712
-    },
-    "locked": false
-  },
-  {
-    "Name": "Miles Bridges",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 23,
+    "G": 25,
     "TotalV": 0.04,
     "Stats": {
       "pts_v": 0.04,
-      "m3_v": 13.9,
-      "reb_v": 1.6,
-      "ast_v": 6.9,
-      "stl_v": 3.0,
-      "blk_v": 1.0,
-      "fg_v": 0.5,
-      "ft_v": 0.473,
-      "to_v": 11.3
+      "m3_v": 2.4,
+      "reb_v": 2.6,
+      "ast_v": 8.9,
+      "stl_v": 1.2,
+      "blk_v": 0.2,
+      "fg_v": 0.397,
+      "ft_v": 12.4,
+      "to_v": 0.852
     },
     "locked": false
   },
@@ -1083,40 +1064,78 @@
     "locked": false
   },
   {
-    "Name": "Tyler Herro",
+    "Name": "Nickeil Alexander-Walker",
     "Pos": "SG",
     "Cost": 1.0,
-    "G": 23,
+    "G": 24,
     "TotalV": 0.03,
     "Stats": {
       "pts_v": 0.03,
-      "m3_v": 3.0,
-      "reb_v": 4.3,
-      "ast_v": 4.7,
-      "stl_v": 0.9,
-      "blk_v": 0.2,
-      "fg_v": 0.462,
-      "ft_v": 0.853,
-      "to_v": 4.4
+      "m3_v": 3.1,
+      "reb_v": 3.4,
+      "ast_v": 2.8,
+      "stl_v": 1.1,
+      "blk_v": 0.4,
+      "fg_v": 0.402,
+      "ft_v": 0.907,
+      "to_v": 4.5
     },
     "locked": false
   },
   {
-    "Name": "Lauri Markkanen",
-    "Pos": "PF",
+    "Name": "Cam Spencer",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 9,
+    "G": 26,
     "TotalV": 0.02,
     "Stats": {
       "pts_v": 0.02,
-      "m3_v": 9.0,
-      "reb_v": 3.6,
-      "ast_v": 6.6,
-      "stl_v": 1.8,
-      "blk_v": 0.6,
-      "fg_v": 0.6,
-      "ft_v": 0.402,
-      "to_v": 14.1
+      "m3_v": 13.3,
+      "reb_v": 2.1,
+      "ast_v": 3.3,
+      "stl_v": 5.8,
+      "blk_v": 0.8,
+      "fg_v": 0.2,
+      "ft_v": 0.528,
+      "to_v": 8.8
+    },
+    "locked": false
+  },
+  {
+    "Name": "James Harden",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 23,
+    "TotalV": 0.02,
+    "Stats": {
+      "pts_v": 0.02,
+      "m3_v": 2.8,
+      "reb_v": 4.6,
+      "ast_v": 6.3,
+      "stl_v": 0.9,
+      "blk_v": 0.4,
+      "fg_v": 0.405,
+      "ft_v": 13.2,
+      "to_v": 0.888
+    },
+    "locked": false
+  },
+  {
+    "Name": "Onyeka Okongwu",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": 0.02,
+    "Stats": {
+      "pts_v": 0.02,
+      "m3_v": 14.1,
+      "reb_v": 1.8,
+      "ast_v": 8.0,
+      "stl_v": 2.6,
+      "blk_v": 0.8,
+      "fg_v": 0.8,
+      "ft_v": 0.487,
+      "to_v": 11.0
     },
     "locked": false
   },
@@ -1140,40 +1159,21 @@
     "locked": false
   },
   {
-    "Name": "Jarrett Allen",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": 0.01,
-    "Stats": {
-      "pts_v": 0.01,
-      "m3_v": 13.1,
-      "reb_v": 0.1,
-      "ast_v": 8.5,
-      "stl_v": 1.8,
-      "blk_v": 0.8,
-      "fg_v": 1.3,
-      "ft_v": 0.641,
-      "to_v": 8.0
-    },
-    "locked": false
-  },
-  {
-    "Name": "Dylan Harper",
+    "Name": "Tyler Herro",
     "Pos": "SG",
     "Cost": 1.0,
-    "G": 20,
+    "G": 24,
     "TotalV": 0.01,
     "Stats": {
       "pts_v": 0.01,
-      "m3_v": 1.1,
-      "reb_v": 4.9,
-      "ast_v": 4.3,
-      "stl_v": 0.8,
-      "blk_v": 0.1,
-      "fg_v": 0.532,
-      "ft_v": 14.1,
-      "to_v": 0.862
+      "m3_v": 3.0,
+      "reb_v": 4.2,
+      "ast_v": 4.7,
+      "stl_v": 0.9,
+      "blk_v": 0.2,
+      "fg_v": 0.457,
+      "ft_v": 0.856,
+      "to_v": 4.3
     },
     "locked": false
   },
@@ -1197,21 +1197,21 @@
     "locked": false
   },
   {
-    "Name": "Onyeka Okongwu",
-    "Pos": "C",
+    "Name": "Dylan Harper",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 23,
-    "TotalV": 0.0,
+    "G": 20,
+    "TotalV": 0.01,
     "Stats": {
-      "pts_v": 0.0,
-      "m3_v": 13.8,
-      "reb_v": 1.7,
-      "ast_v": 8.1,
-      "stl_v": 2.6,
-      "blk_v": 0.9,
-      "fg_v": 0.9,
-      "ft_v": 0.48,
-      "to_v": 11.0
+      "pts_v": 0.01,
+      "m3_v": 1.1,
+      "reb_v": 4.9,
+      "ast_v": 4.3,
+      "stl_v": 0.8,
+      "blk_v": 0.1,
+      "fg_v": 0.532,
+      "ft_v": 14.1,
+      "to_v": 0.862
     },
     "locked": false
   },
@@ -1231,120 +1231,6 @@
       "fg_v": 0.0,
       "ft_v": 0.696,
       "to_v": 11.5
-    },
-    "locked": false
-  },
-  {
-    "Name": "Nickeil Alexander-Walker",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": 0.0,
-    "Stats": {
-      "pts_v": 0.0,
-      "m3_v": 3.1,
-      "reb_v": 3.4,
-      "ast_v": 2.9,
-      "stl_v": 1.1,
-      "blk_v": 0.4,
-      "fg_v": 0.402,
-      "ft_v": 0.9,
-      "to_v": 4.3
-    },
-    "locked": false
-  },
-  {
-    "Name": "James Harden",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 22,
-    "TotalV": -0.01,
-    "Stats": {
-      "pts_v": -0.01,
-      "m3_v": 2.8,
-      "reb_v": 4.7,
-      "ast_v": 6.2,
-      "stl_v": 0.8,
-      "blk_v": 0.4,
-      "fg_v": 0.405,
-      "ft_v": 13.4,
-      "to_v": 0.884
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jalen Brunson",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": -0.01,
-    "Stats": {
-      "pts_v": -0.01,
-      "m3_v": 2.6,
-      "reb_v": 3.0,
-      "ast_v": 6.0,
-      "stl_v": 0.8,
-      "blk_v": 0.3,
-      "fg_v": 0.431,
-      "ft_v": 0.817,
-      "to_v": 5.9
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jalen Johnson",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 20,
-    "TotalV": -0.01,
-    "Stats": {
-      "pts_v": -0.01,
-      "m3_v": 1.0,
-      "reb_v": 9.3,
-      "ast_v": 6.4,
-      "stl_v": 0.8,
-      "blk_v": 0.5,
-      "fg_v": 0.476,
-      "ft_v": 0.791,
-      "to_v": 5.5
-    },
-    "locked": false
-  },
-  {
-    "Name": "Cam Spencer",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 25,
-    "TotalV": -0.02,
-    "Stats": {
-      "pts_v": -0.02,
-      "m3_v": 12.8,
-      "reb_v": 2.0,
-      "ast_v": 3.3,
-      "stl_v": 5.7,
-      "blk_v": 0.8,
-      "fg_v": 0.2,
-      "ft_v": 0.521,
-      "to_v": 8.5
-    },
-    "locked": false
-  },
-  {
-    "Name": "Zach LaVine",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 16,
-    "TotalV": -0.02,
-    "Stats": {
-      "pts_v": -0.02,
-      "m3_v": 2.6,
-      "reb_v": 3.8,
-      "ast_v": 2.6,
-      "stl_v": 1.0,
-      "blk_v": 0.5,
-      "fg_v": 0.496,
-      "ft_v": 14.1,
-      "to_v": 0.843
     },
     "locked": false
   },
@@ -1387,6 +1273,44 @@
     "locked": false
   },
   {
+    "Name": "Zach LaVine",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 16,
+    "TotalV": -0.02,
+    "Stats": {
+      "pts_v": -0.02,
+      "m3_v": 2.6,
+      "reb_v": 3.8,
+      "ast_v": 2.6,
+      "stl_v": 1.0,
+      "blk_v": 0.5,
+      "fg_v": 0.496,
+      "ft_v": 14.1,
+      "to_v": 0.843
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jarrett Allen",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 22,
+    "TotalV": -0.03,
+    "Stats": {
+      "pts_v": -0.03,
+      "m3_v": 12.7,
+      "reb_v": 0.1,
+      "ast_v": 8.3,
+      "stl_v": 1.7,
+      "blk_v": 0.7,
+      "fg_v": 1.2,
+      "ft_v": 0.641,
+      "to_v": 7.7
+    },
+    "locked": false
+  },
+  {
     "Name": "Matisse Thybulle",
     "Pos": "SG",
     "Cost": 1.0,
@@ -1406,21 +1330,21 @@
     "locked": false
   },
   {
-    "Name": "Wendell Carter Jr.",
-    "Pos": "C",
+    "Name": "Jalen Brunson",
+    "Pos": "PG",
     "Cost": 1.0,
-    "G": 22,
-    "TotalV": -0.04,
+    "G": 25,
+    "TotalV": -0.03,
     "Stats": {
-      "pts_v": -0.04,
-      "m3_v": 12.7,
-      "reb_v": 0.9,
-      "ast_v": 8.8,
-      "stl_v": 1.5,
-      "blk_v": 1.0,
-      "fg_v": 0.8,
-      "ft_v": 0.565,
-      "to_v": 8.0
+      "pts_v": -0.03,
+      "m3_v": 2.6,
+      "reb_v": 3.0,
+      "ast_v": 6.0,
+      "stl_v": 0.9,
+      "blk_v": 0.2,
+      "fg_v": 0.427,
+      "ft_v": 0.805,
+      "to_v": 6.0
     },
     "locked": false
   },
@@ -1429,9 +1353,9 @@
     "Pos": "PG",
     "Cost": 1.0,
     "G": 18,
-    "TotalV": -0.05,
+    "TotalV": -0.04,
     "Stats": {
-      "pts_v": -0.05,
+      "pts_v": -0.04,
       "m3_v": 3.1,
       "reb_v": 3.2,
       "ast_v": 4.2,
@@ -1440,6 +1364,25 @@
       "fg_v": 0.391,
       "ft_v": 0.908,
       "to_v": 6.6
+    },
+    "locked": false
+  },
+  {
+    "Name": "Brandin Podziemski",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 22,
+    "TotalV": -0.05,
+    "Stats": {
+      "pts_v": -0.05,
+      "m3_v": 2.8,
+      "reb_v": 4.8,
+      "ast_v": 3.8,
+      "stl_v": 1.0,
+      "blk_v": 0.4,
+      "fg_v": 0.487,
+      "ft_v": 12.0,
+      "to_v": 0.675
     },
     "locked": false
   },
@@ -1463,21 +1406,40 @@
     "locked": false
   },
   {
-    "Name": "Evan Mobley",
-    "Pos": "PF",
+    "Name": "Deni Avdija",
+    "Pos": "SF",
     "Cost": 1.0,
-    "G": 13,
+    "G": 23,
     "TotalV": -0.05,
     "Stats": {
       "pts_v": -0.05,
-      "m3_v": 13.0,
-      "reb_v": 1.8,
-      "ast_v": 7.2,
-      "stl_v": 3.4,
+      "m3_v": 2.3,
+      "reb_v": 7.3,
+      "ast_v": 6.2,
+      "stl_v": 1.1,
       "blk_v": 0.5,
-      "fg_v": 1.1,
-      "ft_v": 0.531,
-      "to_v": 11.2
+      "fg_v": 0.495,
+      "ft_v": 0.7,
+      "to_v": 8.3
+    },
+    "locked": false
+  },
+  {
+    "Name": "Caleb Wilson",
+    "Pos": "PF",
+    "Cost": 1.0,
+    "G": 10,
+    "TotalV": -0.05,
+    "Stats": {
+      "pts_v": -0.05,
+      "m3_v": 10.0,
+      "reb_v": 2.3,
+      "ast_v": 6.2,
+      "stl_v": 1.9,
+      "blk_v": 1.8,
+      "fg_v": 0.9,
+      "ft_v": 0.42,
+      "to_v": 0.732
     },
     "locked": false
   },
@@ -1486,9 +1448,9 @@
     "Pos": "SF",
     "Cost": 1.0,
     "G": 16,
-    "TotalV": -0.06,
+    "TotalV": -0.05,
     "Stats": {
-      "pts_v": -0.06,
+      "pts_v": -0.05,
       "m3_v": 3.4,
       "reb_v": 1.8,
       "ast_v": 2.1,
@@ -1497,25 +1459,6 @@
       "fg_v": 0.424,
       "ft_v": 11.5,
       "to_v": 0.857
-    },
-    "locked": false
-  },
-  {
-    "Name": "Dejounte Murray",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 10,
-    "TotalV": -0.06,
-    "Stats": {
-      "pts_v": -0.06,
-      "m3_v": 10.0,
-      "reb_v": 13.3,
-      "ast_v": 0.9,
-      "stl_v": 4.3,
-      "blk_v": 4.2,
-      "fg_v": 1.6,
-      "ft_v": 0.5,
-      "to_v": 0.436
     },
     "locked": false
   },
@@ -1539,40 +1482,40 @@
     "locked": false
   },
   {
-    "Name": "Caleb Wilson",
-    "Pos": "PF",
+    "Name": "Yaxel Lendeborg",
+    "Pos": "SF",
     "Cost": 1.0,
-    "G": 10,
+    "G": 24,
     "TotalV": -0.06,
     "Stats": {
       "pts_v": -0.06,
-      "m3_v": 10.0,
-      "reb_v": 2.3,
-      "ast_v": 6.2,
-      "stl_v": 1.9,
-      "blk_v": 1.8,
-      "fg_v": 0.9,
-      "ft_v": 0.42,
-      "to_v": 0.732
+      "m3_v": 1.8,
+      "reb_v": 7.5,
+      "ast_v": 4.0,
+      "stl_v": 1.1,
+      "blk_v": 0.8,
+      "fg_v": 0.472,
+      "ft_v": 14.7,
+      "to_v": 0.748
     },
     "locked": false
   },
   {
-    "Name": "Ace Bailey",
-    "Pos": "SF",
+    "Name": "Wendell Carter Jr.",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 25,
+    "G": 23,
     "TotalV": -0.06,
     "Stats": {
       "pts_v": -0.06,
-      "m3_v": 14.2,
-      "reb_v": 1.7,
-      "ast_v": 5.9,
-      "stl_v": 2.0,
-      "blk_v": 1.1,
-      "fg_v": 1.0,
-      "ft_v": 0.467,
-      "to_v": 12.2
+      "m3_v": 12.4,
+      "reb_v": 0.9,
+      "ast_v": 8.9,
+      "stl_v": 1.5,
+      "blk_v": 0.9,
+      "fg_v": 0.8,
+      "ft_v": 0.564,
+      "to_v": 7.9
     },
     "locked": false
   },
@@ -1596,6 +1539,44 @@
     "locked": false
   },
   {
+    "Name": "Jalen Johnson",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 21,
+    "TotalV": -0.07,
+    "Stats": {
+      "pts_v": -0.07,
+      "m3_v": 0.9,
+      "reb_v": 8.9,
+      "ast_v": 6.2,
+      "stl_v": 0.8,
+      "blk_v": 0.5,
+      "fg_v": 0.474,
+      "ft_v": 0.786,
+      "to_v": 5.3
+    },
+    "locked": false
+  },
+  {
+    "Name": "Lauri Markkanen",
+    "Pos": "PF",
+    "Cost": 1.0,
+    "G": 10,
+    "TotalV": -0.07,
+    "Stats": {
+      "pts_v": -0.07,
+      "m3_v": 10.0,
+      "reb_v": 3.2,
+      "ast_v": 6.3,
+      "stl_v": 1.8,
+      "blk_v": 0.6,
+      "fg_v": 0.5,
+      "ft_v": 0.391,
+      "to_v": 13.8
+    },
+    "locked": false
+  },
+  {
     "Name": "Paul Reed",
     "Pos": "C",
     "Cost": 1.0,
@@ -1615,40 +1596,21 @@
     "locked": false
   },
   {
-    "Name": "Keyonte George",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": -0.08,
-    "Stats": {
-      "pts_v": -0.08,
-      "m3_v": 2.4,
-      "reb_v": 4.0,
-      "ast_v": 6.6,
-      "stl_v": 1.0,
-      "blk_v": 0.2,
-      "fg_v": 0.452,
-      "ft_v": 0.839,
-      "to_v": 6.2
-    },
-    "locked": false
-  },
-  {
-    "Name": "Julius Randle",
+    "Name": "Evan Mobley",
     "Pos": "PF",
     "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.08,
+    "G": 14,
+    "TotalV": -0.07,
     "Stats": {
-      "pts_v": -0.08,
-      "m3_v": 1.7,
-      "reb_v": 6.0,
-      "ast_v": 4.6,
-      "stl_v": 1.1,
-      "blk_v": 0.1,
-      "fg_v": 0.482,
-      "ft_v": 0.826,
-      "to_v": 6.7
+      "pts_v": -0.07,
+      "m3_v": 14.0,
+      "reb_v": 1.7,
+      "ast_v": 7.4,
+      "stl_v": 3.4,
+      "blk_v": 0.6,
+      "fg_v": 1.0,
+      "ft_v": 0.547,
+      "to_v": 11.5
     },
     "locked": false
   },
@@ -1672,21 +1634,40 @@
     "locked": false
   },
   {
-    "Name": "Deni Avdija",
+    "Name": "Julius Randle",
+    "Pos": "PF",
+    "Cost": 1.0,
+    "G": 23,
+    "TotalV": -0.08,
+    "Stats": {
+      "pts_v": -0.08,
+      "m3_v": 1.7,
+      "reb_v": 6.0,
+      "ast_v": 4.6,
+      "stl_v": 1.1,
+      "blk_v": 0.1,
+      "fg_v": 0.482,
+      "ft_v": 0.826,
+      "to_v": 6.7
+    },
+    "locked": false
+  },
+  {
+    "Name": "Dominick Barlow",
     "Pos": "SF",
     "Cost": 1.0,
-    "G": 22,
-    "TotalV": -0.09,
+    "G": 8,
+    "TotalV": -0.08,
     "Stats": {
-      "pts_v": -0.09,
-      "m3_v": 2.2,
-      "reb_v": 7.3,
-      "ast_v": 6.0,
-      "stl_v": 1.0,
-      "blk_v": 0.5,
-      "fg_v": 0.496,
-      "ft_v": 0.708,
-      "to_v": 8.4
+      "pts_v": -0.08,
+      "m3_v": 8.0,
+      "reb_v": 10.1,
+      "ast_v": 0.1,
+      "stl_v": 5.4,
+      "blk_v": 0.8,
+      "fg_v": 0.9,
+      "ft_v": 1.3,
+      "to_v": 0.672
     },
     "locked": false
   },
@@ -1714,9 +1695,9 @@
     "Pos": "C",
     "Cost": 1.0,
     "G": 19,
-    "TotalV": -0.1,
+    "TotalV": -0.09,
     "Stats": {
-      "pts_v": -0.1,
+      "pts_v": -0.09,
       "m3_v": 7.9,
       "reb_v": 1.4,
       "ast_v": 6.4,
@@ -1729,21 +1710,59 @@
     "locked": false
   },
   {
-    "Name": "Darryn Peterson",
-    "Pos": "SG",
+    "Name": "Keyonte George",
+    "Pos": "PG",
     "Cost": 1.0,
     "G": 25,
+    "TotalV": -0.09,
+    "Stats": {
+      "pts_v": -0.09,
+      "m3_v": 2.3,
+      "reb_v": 3.9,
+      "ast_v": 6.7,
+      "stl_v": 1.0,
+      "blk_v": 0.2,
+      "fg_v": 0.45,
+      "ft_v": 14.9,
+      "to_v": 0.841
+    },
+    "locked": false
+  },
+  {
+    "Name": "Ace Bailey",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 26,
     "TotalV": -0.1,
     "Stats": {
       "pts_v": -0.1,
-      "m3_v": 1.7,
-      "reb_v": 4.2,
-      "ast_v": 4.0,
+      "m3_v": 14.0,
+      "reb_v": 1.6,
+      "ast_v": 5.8,
+      "stl_v": 1.9,
+      "blk_v": 1.1,
+      "fg_v": 1.0,
+      "ft_v": 0.464,
+      "to_v": 12.2
+    },
+    "locked": false
+  },
+  {
+    "Name": "Kel'el Ware",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 26,
+    "TotalV": -0.1,
+    "Stats": {
+      "pts_v": -0.1,
+      "m3_v": 10.6,
+      "reb_v": 0.9,
+      "ast_v": 7.7,
       "stl_v": 1.2,
-      "blk_v": 0.9,
-      "fg_v": 0.416,
-      "ft_v": 13.6,
-      "to_v": 0.798
+      "blk_v": 0.8,
+      "fg_v": 1.3,
+      "ft_v": 0.476,
+      "to_v": 8.7
     },
     "locked": false
   },
@@ -1786,25 +1805,6 @@
     "locked": false
   },
   {
-    "Name": "Brandin Podziemski",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": -0.11,
-    "Stats": {
-      "pts_v": -0.11,
-      "m3_v": 2.8,
-      "reb_v": 4.8,
-      "ast_v": 3.7,
-      "stl_v": 1.0,
-      "blk_v": 0.4,
-      "fg_v": 0.475,
-      "ft_v": 12.1,
-      "to_v": 0.658
-    },
-    "locked": false
-  },
-  {
     "Name": "Ajay Mitchell",
     "Pos": "SG",
     "Cost": 1.0,
@@ -1824,40 +1824,21 @@
     "locked": false
   },
   {
-    "Name": "Kel'el Ware",
-    "Pos": "C",
+    "Name": "Darryn Peterson",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 25,
-    "TotalV": -0.11,
+    "G": 26,
+    "TotalV": -0.12,
     "Stats": {
-      "pts_v": -0.11,
-      "m3_v": 10.5,
-      "reb_v": 0.9,
-      "ast_v": 7.6,
+      "pts_v": -0.12,
+      "m3_v": 1.7,
+      "reb_v": 4.1,
+      "ast_v": 4.0,
       "stl_v": 1.2,
       "blk_v": 0.8,
-      "fg_v": 1.3,
-      "ft_v": 0.477,
-      "to_v": 8.6
-    },
-    "locked": false
-  },
-  {
-    "Name": "Yaxel Lendeborg",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.13,
-    "Stats": {
-      "pts_v": -0.13,
-      "m3_v": 1.8,
-      "reb_v": 7.6,
-      "ast_v": 3.8,
-      "stl_v": 1.0,
-      "blk_v": 0.7,
-      "fg_v": 0.464,
-      "ft_v": 14.4,
-      "to_v": 0.748
+      "fg_v": 0.411,
+      "ft_v": 13.7,
+      "to_v": 0.802
     },
     "locked": false
   },
@@ -1881,13 +1862,51 @@
     "locked": false
   },
   {
+    "Name": "Dejounte Murray",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 11,
+    "TotalV": -0.13,
+    "Stats": {
+      "pts_v": -0.13,
+      "m3_v": 11.0,
+      "reb_v": 12.8,
+      "ast_v": 0.8,
+      "stl_v": 4.5,
+      "blk_v": 4.2,
+      "fg_v": 1.5,
+      "ft_v": 0.5,
+      "to_v": 0.424
+    },
+    "locked": false
+  },
+  {
+    "Name": "Darius Acuff Jr.",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 23,
+    "TotalV": -0.14,
+    "Stats": {
+      "pts_v": -0.14,
+      "m3_v": 2.9,
+      "reb_v": 3.7,
+      "ast_v": 6.9,
+      "stl_v": 0.8,
+      "blk_v": 0.3,
+      "fg_v": 0.406,
+      "ft_v": 0.857,
+      "to_v": 4.3
+    },
+    "locked": false
+  },
+  {
     "Name": "Justin Champagnie",
     "Pos": "SF",
     "Cost": 1.0,
     "G": 4,
-    "TotalV": -0.13,
+    "TotalV": -0.14,
     "Stats": {
-      "pts_v": -0.13,
+      "pts_v": -0.14,
       "m3_v": 4.0,
       "reb_v": 7.3,
       "ast_v": 0.5,
@@ -1919,25 +1938,6 @@
     "locked": false
   },
   {
-    "Name": "Jakob Poeltl",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": -0.14,
-    "Stats": {
-      "pts_v": -0.14,
-      "m3_v": 9.9,
-      "reb_v": 0.0,
-      "ast_v": 7.5,
-      "stl_v": 2.0,
-      "blk_v": 1.0,
-      "fg_v": 0.9,
-      "ft_v": 0.591,
-      "to_v": 7.1
-    },
-    "locked": false
-  },
-  {
     "Name": "Julian Champagnie",
     "Pos": "SF",
     "Cost": 1.0,
@@ -1957,32 +1957,13 @@
     "locked": false
   },
   {
-    "Name": "Darius Acuff Jr.",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.15,
-    "Stats": {
-      "pts_v": -0.15,
-      "m3_v": 2.9,
-      "reb_v": 3.7,
-      "ast_v": 6.9,
-      "stl_v": 0.8,
-      "blk_v": 0.3,
-      "fg_v": 0.406,
-      "ft_v": 0.857,
-      "to_v": 4.3
-    },
-    "locked": false
-  },
-  {
     "Name": "Brandon Ingram",
     "Pos": "SF",
     "Cost": 1.0,
     "G": 7,
-    "TotalV": -0.15,
+    "TotalV": -0.14,
     "Stats": {
-      "pts_v": -0.15,
+      "pts_v": -0.14,
       "m3_v": 7.0,
       "reb_v": 1.4,
       "ast_v": 5.4,
@@ -1991,6 +1972,44 @@
       "fg_v": 0.7,
       "ft_v": 0.402,
       "to_v": 0.875
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jakob Poeltl",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 21,
+    "TotalV": -0.14,
+    "Stats": {
+      "pts_v": -0.14,
+      "m3_v": 9.9,
+      "reb_v": 0.0,
+      "ast_v": 7.5,
+      "stl_v": 2.0,
+      "blk_v": 1.0,
+      "fg_v": 0.9,
+      "ft_v": 0.591,
+      "to_v": 7.1
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jusuf Nurkic",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 7,
+    "TotalV": -0.15,
+    "Stats": {
+      "pts_v": -0.15,
+      "m3_v": 7.0,
+      "reb_v": 8.3,
+      "ast_v": 0.7,
+      "stl_v": 8.6,
+      "blk_v": 7.7,
+      "fg_v": 1.1,
+      "ft_v": 0.0,
+      "to_v": 0.622
     },
     "locked": false
   },
@@ -2014,6 +2033,44 @@
     "locked": false
   },
   {
+    "Name": "Anthony Black",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 19,
+    "TotalV": -0.15,
+    "Stats": {
+      "pts_v": -0.15,
+      "m3_v": 13.4,
+      "reb_v": 1.6,
+      "ast_v": 5.3,
+      "stl_v": 5.3,
+      "blk_v": 1.6,
+      "fg_v": 0.7,
+      "ft_v": 0.423,
+      "to_v": 10.6
+    },
+    "locked": false
+  },
+  {
+    "Name": "C.J. McCollum",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 14,
+    "TotalV": -0.15,
+    "Stats": {
+      "pts_v": -0.15,
+      "m3_v": 14.0,
+      "reb_v": 14.5,
+      "ast_v": 1.8,
+      "stl_v": 3.1,
+      "blk_v": 3.9,
+      "fg_v": 1.1,
+      "ft_v": 0.5,
+      "to_v": 0.433
+    },
+    "locked": false
+  },
+  {
     "Name": "Brook Lopez",
     "Pos": "C",
     "Cost": 1.0,
@@ -2033,78 +2090,21 @@
     "locked": false
   },
   {
-    "Name": "C.J. McCollum",
-    "Pos": "PG",
+    "Name": "Toumani Camara",
+    "Pos": "PF",
     "Cost": 1.0,
-    "G": 14,
+    "G": 25,
     "TotalV": -0.16,
     "Stats": {
       "pts_v": -0.16,
-      "m3_v": 14.0,
-      "reb_v": 14.5,
-      "ast_v": 1.8,
-      "stl_v": 3.1,
-      "blk_v": 3.9,
-      "fg_v": 1.1,
-      "ft_v": 0.5,
-      "to_v": 0.433
-    },
-    "locked": false
-  },
-  {
-    "Name": "Grayson Allen",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 18,
-    "TotalV": -0.16,
-    "Stats": {
-      "pts_v": -0.16,
-      "m3_v": 14.4,
-      "reb_v": 3.1,
-      "ast_v": 3.3,
-      "stl_v": 3.2,
-      "blk_v": 0.9,
-      "fg_v": 0.2,
-      "ft_v": 0.446,
-      "to_v": 9.3
-    },
-    "locked": false
-  },
-  {
-    "Name": "Anthony Black",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 18,
-    "TotalV": -0.17,
-    "Stats": {
-      "pts_v": -0.17,
-      "m3_v": 13.6,
-      "reb_v": 1.6,
-      "ast_v": 5.1,
-      "stl_v": 5.2,
-      "blk_v": 1.6,
+      "m3_v": 12.8,
+      "reb_v": 2.6,
+      "ast_v": 4.3,
+      "stl_v": 1.6,
+      "blk_v": 1.0,
       "fg_v": 0.7,
-      "ft_v": 0.424,
-      "to_v": 10.6
-    },
-    "locked": false
-  },
-  {
-    "Name": "Matas Buzelis",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.17,
-    "Stats": {
-      "pts_v": -0.17,
-      "m3_v": 2.1,
-      "reb_v": 4.7,
-      "ast_v": 2.0,
-      "stl_v": 0.4,
-      "blk_v": 0.9,
-      "fg_v": 0.454,
-      "ft_v": 11.3,
-      "to_v": 0.888
+      "ft_v": 0.433,
+      "to_v": 10.5
     },
     "locked": false
   },
@@ -2128,6 +2128,63 @@
     "locked": false
   },
   {
+    "Name": "Matas Buzelis",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 23,
+    "TotalV": -0.17,
+    "Stats": {
+      "pts_v": -0.17,
+      "m3_v": 2.1,
+      "reb_v": 4.7,
+      "ast_v": 2.0,
+      "stl_v": 0.4,
+      "blk_v": 0.9,
+      "fg_v": 0.454,
+      "ft_v": 11.3,
+      "to_v": 0.888
+    },
+    "locked": false
+  },
+  {
+    "Name": "Alexandre Sarr",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": -0.17,
+    "Stats": {
+      "pts_v": -0.17,
+      "m3_v": 10.0,
+      "reb_v": 1.1,
+      "ast_v": 6.1,
+      "stl_v": 1.6,
+      "blk_v": 0.7,
+      "fg_v": 1.3,
+      "ft_v": 0.505,
+      "to_v": 7.8
+    },
+    "locked": false
+  },
+  {
+    "Name": "Saddiq Bey",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 25,
+    "TotalV": -0.17,
+    "Stats": {
+      "pts_v": -0.17,
+      "m3_v": 14.9,
+      "reb_v": 2.1,
+      "ast_v": 4.5,
+      "stl_v": 2.6,
+      "blk_v": 0.9,
+      "fg_v": 0.3,
+      "ft_v": 0.403,
+      "to_v": 12.4
+    },
+    "locked": false
+  },
+  {
     "Name": "Kelly Oubre",
     "Pos": "SF",
     "Cost": 1.0,
@@ -2143,25 +2200,6 @@
       "fg_v": 0.9,
       "ft_v": 0.498,
       "to_v": 9.2
-    },
-    "locked": false
-  },
-  {
-    "Name": "Klay Thompson",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 22,
-    "TotalV": -0.18,
-    "Stats": {
-      "pts_v": -0.18,
-      "m3_v": 14.4,
-      "reb_v": 3.6,
-      "ast_v": 1.9,
-      "stl_v": 2.4,
-      "blk_v": 0.4,
-      "fg_v": 0.7,
-      "ft_v": 0.416,
-      "to_v": 11.6
     },
     "locked": false
   },
@@ -2185,97 +2223,59 @@
     "locked": false
   },
   {
-    "Name": "Saddiq Bey",
+    "Name": "Tristan da Silva",
     "Pos": "SF",
-    "Cost": 1.0,
-    "G": 25,
-    "TotalV": -0.18,
-    "Stats": {
-      "pts_v": -0.18,
-      "m3_v": 14.9,
-      "reb_v": 2.1,
-      "ast_v": 4.5,
-      "stl_v": 2.6,
-      "blk_v": 0.9,
-      "fg_v": 0.3,
-      "ft_v": 0.403,
-      "to_v": 12.4
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jaxson Hayes",
-    "Pos": "C",
     "Cost": 1.0,
     "G": 21,
     "TotalV": -0.18,
     "Stats": {
       "pts_v": -0.18,
-      "m3_v": 10.0,
-      "reb_v": 0.0,
-      "ast_v": 6.6,
-      "stl_v": 1.8,
-      "blk_v": 0.8,
-      "fg_v": 1.1,
-      "ft_v": 0.678,
-      "to_v": 5.6
-    },
-    "locked": false
-  },
-  {
-    "Name": "Toumani Camara",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": -0.19,
-    "Stats": {
-      "pts_v": -0.19,
-      "m3_v": 12.5,
-      "reb_v": 2.6,
-      "ast_v": 4.3,
+      "m3_v": 14.3,
+      "reb_v": 3.6,
+      "ast_v": 3.7,
       "stl_v": 1.5,
-      "blk_v": 0.9,
-      "fg_v": 0.7,
-      "ft_v": 0.436,
-      "to_v": 10.1
+      "blk_v": 0.5,
+      "fg_v": 0.2,
+      "ft_v": 0.484,
+      "to_v": 10.6
     },
     "locked": false
   },
   {
-    "Name": "Alexandre Sarr",
-    "Pos": "C",
+    "Name": "Grayson Allen",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 19,
+    "TotalV": -0.18,
+    "Stats": {
+      "pts_v": -0.18,
+      "m3_v": 14.2,
+      "reb_v": 3.0,
+      "ast_v": 3.4,
+      "stl_v": 3.1,
+      "blk_v": 0.8,
+      "fg_v": 0.3,
+      "ft_v": 0.438,
+      "to_v": 9.4
+    },
+    "locked": false
+  },
+  {
+    "Name": "Klay Thompson",
+    "Pos": "SF",
     "Cost": 1.0,
     "G": 23,
     "TotalV": -0.19,
     "Stats": {
       "pts_v": -0.19,
-      "m3_v": 9.9,
-      "reb_v": 1.1,
-      "ast_v": 6.2,
-      "stl_v": 1.5,
-      "blk_v": 0.7,
-      "fg_v": 1.2,
-      "ft_v": 0.5,
-      "to_v": 7.7
-    },
-    "locked": false
-  },
-  {
-    "Name": "Tristan da Silva",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 20,
-    "TotalV": -0.19,
-    "Stats": {
-      "pts_v": -0.19,
-      "m3_v": 14.3,
-      "reb_v": 3.5,
-      "ast_v": 3.7,
-      "stl_v": 1.5,
-      "blk_v": 0.5,
-      "fg_v": 0.3,
-      "ft_v": 0.488,
-      "to_v": 10.6
+      "m3_v": 14.4,
+      "reb_v": 3.6,
+      "ast_v": 1.9,
+      "stl_v": 2.3,
+      "blk_v": 0.4,
+      "fg_v": 0.7,
+      "ft_v": 0.414,
+      "to_v": 11.6
     },
     "locked": false
   },
@@ -2283,37 +2283,18 @@
     "Name": "De'Anthony Melton",
     "Pos": "PG",
     "Cost": 1.0,
-    "G": 22,
+    "G": 23,
     "TotalV": -0.2,
     "Stats": {
       "pts_v": -0.2,
       "m3_v": 9.6,
       "reb_v": 2.1,
-      "ast_v": 3.9,
+      "ast_v": 3.8,
       "stl_v": 3.2,
-      "blk_v": 1.5,
+      "blk_v": 1.6,
       "fg_v": 0.5,
-      "ft_v": 0.372,
+      "ft_v": 0.374,
       "to_v": 8.3
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jusuf Nurkic",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 6,
-    "TotalV": -0.2,
-    "Stats": {
-      "pts_v": -0.2,
-      "m3_v": 6.0,
-      "reb_v": 7.2,
-      "ast_v": 0.7,
-      "stl_v": 8.2,
-      "blk_v": 8.0,
-      "fg_v": 1.0,
-      "ft_v": 0.0,
-      "to_v": 0.548
     },
     "locked": false
   },
@@ -2337,21 +2318,21 @@
     "locked": false
   },
   {
-    "Name": "Josh Hart",
-    "Pos": "SG",
+    "Name": "Jaxson Hayes",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 19,
+    "G": 22,
     "TotalV": -0.21,
     "Stats": {
       "pts_v": -0.21,
-      "m3_v": 8.2,
-      "reb_v": 1.5,
-      "ast_v": 6.6,
-      "stl_v": 4.6,
-      "blk_v": 1.4,
-      "fg_v": 0.3,
-      "ft_v": 0.384,
-      "to_v": 7.9
+      "m3_v": 9.8,
+      "reb_v": 0.0,
+      "ast_v": 6.7,
+      "stl_v": 1.7,
+      "blk_v": 0.8,
+      "fg_v": 1.0,
+      "ft_v": 0.675,
+      "to_v": 5.5
     },
     "locked": false
   },
@@ -2375,25 +2356,6 @@
     "locked": false
   },
   {
-    "Name": "Meleek Thomas",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 19,
-    "TotalV": -0.22,
-    "Stats": {
-      "pts_v": -0.22,
-      "m3_v": 12.3,
-      "reb_v": 2.3,
-      "ast_v": 2.6,
-      "stl_v": 1.8,
-      "blk_v": 1.3,
-      "fg_v": 0.2,
-      "ft_v": 0.476,
-      "to_v": 10.1
-    },
-    "locked": false
-  },
-  {
     "Name": "Derrick Jones",
     "Pos": "SF",
     "Cost": 1.0,
@@ -2413,40 +2375,78 @@
     "locked": false
   },
   {
-    "Name": "Mo Bamba",
-    "Pos": "C",
+    "Name": "Josh Hart",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 17,
-    "TotalV": -0.24,
+    "G": 20,
+    "TotalV": -0.23,
     "Stats": {
-      "pts_v": -0.24,
-      "m3_v": 7.6,
-      "reb_v": 0.4,
-      "ast_v": 6.2,
-      "stl_v": 0.9,
-      "blk_v": 0.3,
-      "fg_v": 1.5,
-      "ft_v": 0.688,
-      "to_v": 4.7
+      "pts_v": -0.23,
+      "m3_v": 7.9,
+      "reb_v": 1.4,
+      "ast_v": 6.5,
+      "stl_v": 4.4,
+      "blk_v": 1.4,
+      "fg_v": 0.3,
+      "ft_v": 0.378,
+      "to_v": 7.8
     },
     "locked": false
   },
   {
-    "Name": "Robert Williams",
-    "Pos": "C",
+    "Name": "Meleek Thomas",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 18,
-    "TotalV": -0.25,
+    "G": 20,
+    "TotalV": -0.24,
     "Stats": {
-      "pts_v": -0.25,
-      "m3_v": 5.9,
-      "reb_v": 0.0,
-      "ast_v": 6.6,
-      "stl_v": 0.9,
-      "blk_v": 0.6,
-      "fg_v": 1.1,
-      "ft_v": 0.625,
-      "to_v": 4.0
+      "pts_v": -0.24,
+      "m3_v": 12.0,
+      "reb_v": 2.2,
+      "ast_v": 2.6,
+      "stl_v": 1.8,
+      "blk_v": 1.3,
+      "fg_v": 0.2,
+      "ft_v": 0.472,
+      "to_v": 10.0
+    },
+    "locked": false
+  },
+  {
+    "Name": "Bones Hyland",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 26,
+    "TotalV": -0.24,
+    "Stats": {
+      "pts_v": -0.24,
+      "m3_v": 12.7,
+      "reb_v": 2.6,
+      "ast_v": 2.0,
+      "stl_v": 3.3,
+      "blk_v": 0.8,
+      "fg_v": 0.3,
+      "ft_v": 0.471,
+      "to_v": 9.2
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jeremiah Fears",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 25,
+    "TotalV": -0.24,
+    "Stats": {
+      "pts_v": -0.24,
+      "m3_v": 1.0,
+      "reb_v": 4.6,
+      "ast_v": 5.5,
+      "stl_v": 1.3,
+      "blk_v": 0.5,
+      "fg_v": 0.404,
+      "ft_v": 14.2,
+      "to_v": 0.813
     },
     "locked": false
   },
@@ -2470,40 +2470,40 @@
     "locked": false
   },
   {
-    "Name": "Jeremiah Fears",
-    "Pos": "PG",
+    "Name": "Rui Hachimura",
+    "Pos": "PF",
     "Cost": 1.0,
-    "G": 25,
+    "G": 20,
     "TotalV": -0.25,
     "Stats": {
       "pts_v": -0.25,
-      "m3_v": 1.0,
-      "reb_v": 4.6,
-      "ast_v": 5.5,
-      "stl_v": 1.3,
-      "blk_v": 0.5,
-      "fg_v": 0.404,
-      "ft_v": 14.2,
-      "to_v": 0.813
+      "m3_v": 14.4,
+      "reb_v": 2.3,
+      "ast_v": 6.2,
+      "stl_v": 1.8,
+      "blk_v": 0.9,
+      "fg_v": 0.3,
+      "ft_v": 0.445,
+      "to_v": 11.8
     },
     "locked": false
   },
   {
-    "Name": "Buddy Hield",
-    "Pos": "SG",
+    "Name": "Cam Johnson",
+    "Pos": "PF",
     "Cost": 1.0,
-    "G": 21,
+    "G": 20,
     "TotalV": -0.25,
     "Stats": {
       "pts_v": -0.25,
-      "m3_v": 10.8,
-      "reb_v": 2.5,
-      "ast_v": 3.2,
-      "stl_v": 2.0,
-      "blk_v": 0.8,
-      "fg_v": 0.1,
-      "ft_v": 0.506,
-      "to_v": 7.7
+      "m3_v": 12.4,
+      "reb_v": 2.1,
+      "ast_v": 3.4,
+      "stl_v": 2.6,
+      "blk_v": 1.3,
+      "fg_v": 0.2,
+      "ft_v": 0.436,
+      "to_v": 10.1
     },
     "locked": false
   },
@@ -2527,21 +2527,21 @@
     "locked": false
   },
   {
-    "Name": "Rui Hachimura",
-    "Pos": "PF",
+    "Name": "Buddy Hield",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 20,
+    "G": 21,
     "TotalV": -0.25,
     "Stats": {
       "pts_v": -0.25,
-      "m3_v": 14.4,
-      "reb_v": 2.3,
-      "ast_v": 6.2,
-      "stl_v": 1.8,
-      "blk_v": 0.9,
-      "fg_v": 0.3,
-      "ft_v": 0.445,
-      "to_v": 11.8
+      "m3_v": 10.8,
+      "reb_v": 2.5,
+      "ast_v": 3.2,
+      "stl_v": 2.0,
+      "blk_v": 0.8,
+      "fg_v": 0.1,
+      "ft_v": 0.506,
+      "to_v": 7.7
     },
     "locked": false
   },
@@ -2550,9 +2550,9 @@
     "Pos": "PG",
     "Cost": 1.0,
     "G": 22,
-    "TotalV": -0.26,
+    "TotalV": -0.25,
     "Stats": {
-      "pts_v": -0.26,
+      "pts_v": -0.25,
       "m3_v": 12.7,
       "reb_v": 0.9,
       "ast_v": 4.0,
@@ -2561,25 +2561,6 @@
       "fg_v": 0.4,
       "ft_v": 0.468,
       "to_v": 9.1
-    },
-    "locked": false
-  },
-  {
-    "Name": "Caleb Martin",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 16,
-    "TotalV": -0.26,
-    "Stats": {
-      "pts_v": -0.26,
-      "m3_v": 6.6,
-      "reb_v": 1.3,
-      "ast_v": 3.5,
-      "stl_v": 2.6,
-      "blk_v": 1.3,
-      "fg_v": 0.1,
-      "ft_v": 0.494,
-      "to_v": 4.9
     },
     "locked": false
   },
@@ -2603,13 +2584,51 @@
     "locked": false
   },
   {
+    "Name": "Caleb Martin",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 16,
+    "TotalV": -0.26,
+    "Stats": {
+      "pts_v": -0.26,
+      "m3_v": 6.6,
+      "reb_v": 1.3,
+      "ast_v": 3.5,
+      "stl_v": 2.6,
+      "blk_v": 1.3,
+      "fg_v": 0.1,
+      "ft_v": 0.494,
+      "to_v": 4.9
+    },
+    "locked": false
+  },
+  {
+    "Name": "Aaron Wiggins",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": -0.26,
+    "Stats": {
+      "pts_v": -0.26,
+      "m3_v": 14.0,
+      "reb_v": 2.8,
+      "ast_v": 3.5,
+      "stl_v": 2.3,
+      "blk_v": 0.9,
+      "fg_v": 0.3,
+      "ft_v": 0.443,
+      "to_v": 12.1
+    },
+    "locked": false
+  },
+  {
     "Name": "Derik Queen",
     "Pos": "C",
     "Cost": 1.0,
     "G": 25,
-    "TotalV": -0.27,
+    "TotalV": -0.26,
     "Stats": {
-      "pts_v": -0.27,
+      "pts_v": -0.26,
       "m3_v": 12.1,
       "reb_v": 0.5,
       "ast_v": 7.0,
@@ -2622,21 +2641,40 @@
     "locked": false
   },
   {
-    "Name": "Aaron Wiggins",
-    "Pos": "SG",
+    "Name": "Mikal Bridges",
+    "Pos": "SF",
     "Cost": 1.0,
-    "G": 23,
+    "G": 25,
     "TotalV": -0.27,
     "Stats": {
       "pts_v": -0.27,
-      "m3_v": 14.1,
-      "reb_v": 2.8,
-      "ast_v": 3.3,
-      "stl_v": 2.3,
-      "blk_v": 0.9,
-      "fg_v": 0.3,
+      "m3_v": 10.4,
+      "reb_v": 1.4,
+      "ast_v": 3.8,
+      "stl_v": 2.8,
+      "blk_v": 1.0,
+      "fg_v": 0.6,
       "ft_v": 0.451,
-      "to_v": 12.0
+      "to_v": 9.5
+    },
+    "locked": false
+  },
+  {
+    "Name": "Coby White",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 16,
+    "TotalV": -0.27,
+    "Stats": {
+      "pts_v": -0.27,
+      "m3_v": 2.4,
+      "reb_v": 2.7,
+      "ast_v": 4.4,
+      "stl_v": 0.8,
+      "blk_v": 0.4,
+      "fg_v": 0.402,
+      "ft_v": 14.9,
+      "to_v": 0.912
     },
     "locked": false
   },
@@ -2660,6 +2698,25 @@
     "locked": false
   },
   {
+    "Name": "Norman Powell",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 14,
+    "TotalV": -0.27,
+    "Stats": {
+      "pts_v": -0.27,
+      "m3_v": 14.0,
+      "reb_v": 2.2,
+      "ast_v": 2.7,
+      "stl_v": 2.4,
+      "blk_v": 1.3,
+      "fg_v": 0.1,
+      "ft_v": 0.447,
+      "to_v": 14.7
+    },
+    "locked": false
+  },
+  {
     "Name": "Pelle Larsson",
     "Pos": "SG",
     "Cost": 1.0,
@@ -2679,78 +2736,40 @@
     "locked": false
   },
   {
-    "Name": "Norman Powell",
-    "Pos": "SG",
+    "Name": "Brandon Miller",
+    "Pos": "SF",
     "Cost": 1.0,
-    "G": 14,
+    "G": 21,
     "TotalV": -0.28,
     "Stats": {
       "pts_v": -0.28,
-      "m3_v": 14.0,
-      "reb_v": 2.2,
+      "m3_v": 2.8,
+      "reb_v": 4.4,
       "ast_v": 2.7,
-      "stl_v": 2.4,
-      "blk_v": 1.3,
-      "fg_v": 0.1,
-      "ft_v": 0.447,
-      "to_v": 14.7
+      "stl_v": 1.0,
+      "blk_v": 0.7,
+      "fg_v": 0.364,
+      "ft_v": 0.865,
+      "to_v": 3.5
     },
     "locked": false
   },
   {
-    "Name": "Bones Hyland",
-    "Pos": "PG",
+    "Name": "Robert Williams",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 25,
+    "G": 19,
     "TotalV": -0.28,
     "Stats": {
       "pts_v": -0.28,
-      "m3_v": 12.0,
-      "reb_v": 2.4,
-      "ast_v": 1.9,
-      "stl_v": 3.2,
-      "blk_v": 0.8,
-      "fg_v": 0.3,
-      "ft_v": 0.464,
-      "to_v": 8.8
-    },
-    "locked": false
-  },
-  {
-    "Name": "Collin Gillespie",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.28,
-    "Stats": {
-      "pts_v": -0.28,
-      "m3_v": 10.0,
-      "reb_v": 2.1,
-      "ast_v": 3.3,
-      "stl_v": 3.7,
-      "blk_v": 1.4,
-      "fg_v": 0.1,
-      "ft_v": 0.418,
-      "to_v": 8.5
-    },
-    "locked": false
-  },
-  {
-    "Name": "Coby White",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 15,
-    "TotalV": -0.28,
-    "Stats": {
-      "pts_v": -0.28,
-      "m3_v": 2.5,
-      "reb_v": 2.7,
-      "ast_v": 4.1,
-      "stl_v": 0.7,
-      "blk_v": 0.3,
-      "fg_v": 0.411,
-      "ft_v": 14.6,
-      "to_v": 0.909
+      "m3_v": 5.6,
+      "reb_v": 0.0,
+      "ast_v": 6.4,
+      "stl_v": 0.9,
+      "blk_v": 0.6,
+      "fg_v": 1.1,
+      "ft_v": 0.625,
+      "to_v": 3.8
     },
     "locked": false
   },
@@ -2770,6 +2789,63 @@
       "fg_v": 0.2,
       "ft_v": 0.427,
       "to_v": 8.1
+    },
+    "locked": false
+  },
+  {
+    "Name": "Mo Bamba",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 18,
+    "TotalV": -0.28,
+    "Stats": {
+      "pts_v": -0.28,
+      "m3_v": 7.3,
+      "reb_v": 0.4,
+      "ast_v": 5.9,
+      "stl_v": 0.9,
+      "blk_v": 0.3,
+      "fg_v": 1.4,
+      "ft_v": 0.691,
+      "to_v": 4.5
+    },
+    "locked": false
+  },
+  {
+    "Name": "Collin Gillespie",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": -0.28,
+    "Stats": {
+      "pts_v": -0.28,
+      "m3_v": 9.8,
+      "reb_v": 2.1,
+      "ast_v": 3.3,
+      "stl_v": 3.9,
+      "blk_v": 1.4,
+      "fg_v": 0.1,
+      "ft_v": 0.414,
+      "to_v": 8.5
+    },
+    "locked": false
+  },
+  {
+    "Name": "Zach Edey",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 20,
+    "TotalV": -0.28,
+    "Stats": {
+      "pts_v": -0.28,
+      "m3_v": 9.0,
+      "reb_v": 0.1,
+      "ast_v": 7.2,
+      "stl_v": 0.9,
+      "blk_v": 0.3,
+      "fg_v": 1.0,
+      "ft_v": 0.595,
+      "to_v": 5.8
     },
     "locked": false
   },
@@ -2812,21 +2888,21 @@
     "locked": false
   },
   {
-    "Name": "AJ Dybantsa",
-    "Pos": "SF",
+    "Name": "Jordan Goodwin",
+    "Pos": "PG",
     "Cost": 1.0,
     "G": 20,
     "TotalV": -0.29,
     "Stats": {
       "pts_v": -0.29,
-      "m3_v": 1.1,
-      "reb_v": 7.6,
-      "ast_v": 3.0,
-      "stl_v": 1.1,
-      "blk_v": 0.5,
-      "fg_v": 0.431,
-      "ft_v": 14.9,
-      "to_v": 0.737
+      "m3_v": 8.1,
+      "reb_v": 1.7,
+      "ast_v": 4.5,
+      "stl_v": 2.6,
+      "blk_v": 1.1,
+      "fg_v": 0.1,
+      "ft_v": 0.401,
+      "to_v": 7.4
     },
     "locked": false
   },
@@ -2835,9 +2911,9 @@
     "Pos": "PG",
     "Cost": 1.0,
     "G": 24,
-    "TotalV": -0.3,
+    "TotalV": -0.29,
     "Stats": {
-      "pts_v": -0.3,
+      "pts_v": -0.29,
       "m3_v": 13.7,
       "reb_v": 2.3,
       "ast_v": 2.9,
@@ -2850,21 +2926,40 @@
     "locked": false
   },
   {
-    "Name": "Mikal Bridges",
-    "Pos": "SF",
+    "Name": "Jalen Williams",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 24,
+    "G": 3,
     "TotalV": -0.3,
     "Stats": {
       "pts_v": -0.3,
-      "m3_v": 10.1,
-      "reb_v": 1.3,
-      "ast_v": 3.6,
-      "stl_v": 2.7,
-      "blk_v": 1.0,
-      "fg_v": 0.5,
-      "ft_v": 0.456,
-      "to_v": 9.4
+      "m3_v": 3.0,
+      "reb_v": 13.7,
+      "ast_v": 1.0,
+      "stl_v": 4.7,
+      "blk_v": 3.3,
+      "fg_v": 1.0,
+      "ft_v": 0.7,
+      "to_v": 0.385
+    },
+    "locked": false
+  },
+  {
+    "Name": "Ja Morant",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 10,
+    "TotalV": -0.3,
+    "Stats": {
+      "pts_v": -0.3,
+      "m3_v": 10.0,
+      "reb_v": 1.7,
+      "ast_v": 2.5,
+      "stl_v": 4.7,
+      "blk_v": 0.9,
+      "fg_v": 0.2,
+      "ft_v": 0.455,
+      "to_v": 14.5
     },
     "locked": false
   },
@@ -2888,25 +2983,6 @@
     "locked": false
   },
   {
-    "Name": "Cam Johnson",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 19,
-    "TotalV": -0.31,
-    "Stats": {
-      "pts_v": -0.31,
-      "m3_v": 12.4,
-      "reb_v": 2.1,
-      "ast_v": 3.3,
-      "stl_v": 2.3,
-      "blk_v": 1.2,
-      "fg_v": 0.1,
-      "ft_v": 0.438,
-      "to_v": 10.2
-    },
-    "locked": false
-  },
-  {
     "Name": "Ziaire Williams",
     "Pos": "SF",
     "Cost": 1.0,
@@ -2926,97 +3002,59 @@
     "locked": false
   },
   {
-    "Name": "Jordan Goodwin",
-    "Pos": "PG",
+    "Name": "AJ Dybantsa",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 21,
+    "TotalV": -0.31,
+    "Stats": {
+      "pts_v": -0.31,
+      "m3_v": 1.0,
+      "reb_v": 7.7,
+      "ast_v": 2.9,
+      "stl_v": 1.0,
+      "blk_v": 0.5,
+      "fg_v": 0.426,
+      "ft_v": 14.8,
+      "to_v": 0.747
+    },
+    "locked": false
+  },
+  {
+    "Name": "Sam Merrill",
+    "Pos": "SG",
     "Cost": 1.0,
     "G": 19,
     "TotalV": -0.31,
     "Stats": {
       "pts_v": -0.31,
-      "m3_v": 8.0,
-      "reb_v": 1.7,
-      "ast_v": 4.6,
-      "stl_v": 2.6,
-      "blk_v": 1.2,
-      "fg_v": 0.1,
-      "ft_v": 0.39,
-      "to_v": 7.4
-    },
-    "locked": false
-  },
-  {
-    "Name": "Ja Morant",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 9,
-    "TotalV": -0.31,
-    "Stats": {
-      "pts_v": -0.31,
-      "m3_v": 9.0,
-      "reb_v": 1.7,
+      "m3_v": 7.9,
+      "reb_v": 1.6,
       "ast_v": 2.7,
-      "stl_v": 4.4,
-      "blk_v": 0.9,
-      "fg_v": 0.2,
-      "ft_v": 0.447,
-      "to_v": 14.7
+      "stl_v": 2.0,
+      "blk_v": 1.1,
+      "fg_v": 0.3,
+      "ft_v": 0.4,
+      "to_v": 6.6
     },
     "locked": false
   },
   {
-    "Name": "Jalen Williams",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 3,
-    "TotalV": -0.31,
-    "Stats": {
-      "pts_v": -0.31,
-      "m3_v": 3.0,
-      "reb_v": 13.7,
-      "ast_v": 1.0,
-      "stl_v": 4.7,
-      "blk_v": 3.3,
-      "fg_v": 1.0,
-      "ft_v": 0.7,
-      "to_v": 0.385
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jaylen Wells",
-    "Pos": "SG",
+    "Name": "Jonathan Kuminga",
+    "Pos": "PF",
     "Cost": 1.0,
     "G": 25,
     "TotalV": -0.31,
     "Stats": {
       "pts_v": -0.31,
-      "m3_v": 10.9,
-      "reb_v": 2.0,
-      "ast_v": 3.4,
-      "stl_v": 1.2,
-      "blk_v": 0.7,
-      "fg_v": 0.2,
-      "ft_v": 0.487,
-      "to_v": 7.9
-    },
-    "locked": false
-  },
-  {
-    "Name": "Zach Edey",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 19,
-    "TotalV": -0.32,
-    "Stats": {
-      "pts_v": -0.32,
-      "m3_v": 8.4,
-      "reb_v": 0.1,
-      "ast_v": 7.1,
-      "stl_v": 0.8,
-      "blk_v": 0.3,
-      "fg_v": 1.0,
-      "ft_v": 0.574,
-      "to_v": 5.7
+      "m3_v": 14.3,
+      "reb_v": 1.6,
+      "ast_v": 5.5,
+      "stl_v": 2.7,
+      "blk_v": 1.0,
+      "fg_v": 0.6,
+      "ft_v": 0.449,
+      "to_v": 11.3
     },
     "locked": false
   },
@@ -3059,21 +3097,21 @@
     "locked": false
   },
   {
-    "Name": "Peyton Watson",
-    "Pos": "SF",
+    "Name": "Jaylen Wells",
+    "Pos": "SG",
     "Cost": 1.0,
-    "G": 20,
-    "TotalV": -0.33,
+    "G": 26,
+    "TotalV": -0.32,
     "Stats": {
-      "pts_v": -0.33,
-      "m3_v": 11.3,
-      "reb_v": 1.3,
-      "ast_v": 4.5,
-      "stl_v": 2.3,
-      "blk_v": 0.9,
-      "fg_v": 1.5,
-      "ft_v": 0.413,
-      "to_v": 10.3
+      "pts_v": -0.32,
+      "m3_v": 10.8,
+      "reb_v": 2.0,
+      "ast_v": 3.4,
+      "stl_v": 1.3,
+      "blk_v": 0.7,
+      "fg_v": 0.2,
+      "ft_v": 0.49,
+      "to_v": 7.8
     },
     "locked": false
   },
@@ -3081,18 +3119,37 @@
     "Name": "Charles Bassey",
     "Pos": "C",
     "Cost": 1.0,
-    "G": 21,
+    "G": 22,
     "TotalV": -0.33,
     "Stats": {
       "pts_v": -0.33,
-      "m3_v": 9.7,
+      "m3_v": 9.8,
       "reb_v": 0.0,
       "ast_v": 6.8,
-      "stl_v": 0.9,
-      "blk_v": 0.4,
+      "stl_v": 1.0,
+      "blk_v": 0.5,
       "fg_v": 0.9,
-      "ft_v": 0.654,
+      "ft_v": 0.659,
       "to_v": 6.3
+    },
+    "locked": false
+  },
+  {
+    "Name": "Naz Reid",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 23,
+    "TotalV": -0.33,
+    "Stats": {
+      "pts_v": -0.33,
+      "m3_v": 2.4,
+      "reb_v": 8.4,
+      "ast_v": 2.3,
+      "stl_v": 0.9,
+      "blk_v": 0.5,
+      "fg_v": 0.381,
+      "ft_v": 0.729,
+      "to_v": 3.7
     },
     "locked": false
   },
@@ -3116,51 +3173,13 @@
     "locked": false
   },
   {
-    "Name": "Naz Reid",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 22,
-    "TotalV": -0.33,
-    "Stats": {
-      "pts_v": -0.33,
-      "m3_v": 2.4,
-      "reb_v": 8.2,
-      "ast_v": 2.3,
-      "stl_v": 0.9,
-      "blk_v": 0.5,
-      "fg_v": 0.385,
-      "ft_v": 0.723,
-      "to_v": 3.8
-    },
-    "locked": false
-  },
-  {
-    "Name": "Leaky Black",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 19,
-    "TotalV": -0.34,
-    "Stats": {
-      "pts_v": -0.34,
-      "m3_v": 3.9,
-      "reb_v": 0.9,
-      "ast_v": 2.8,
-      "stl_v": 1.3,
-      "blk_v": 1.4,
-      "fg_v": 0.5,
-      "ft_v": 0.391,
-      "to_v": 3.6
-    },
-    "locked": false
-  },
-  {
     "Name": "Josh Giddey",
     "Pos": "PG",
     "Cost": 1.0,
     "G": 21,
-    "TotalV": -0.34,
+    "TotalV": -0.33,
     "Stats": {
-      "pts_v": -0.34,
+      "pts_v": -0.33,
       "m3_v": 10.7,
       "reb_v": 1.1,
       "ast_v": 6.4,
@@ -3173,21 +3192,21 @@
     "locked": false
   },
   {
-    "Name": "Zaccharie Risacher",
+    "Name": "Leaky Black",
     "Pos": "SF",
     "Cost": 1.0,
-    "G": 23,
+    "G": 19,
     "TotalV": -0.34,
     "Stats": {
-      "pts_v": -0.34,
-      "m3_v": 8.3,
-      "reb_v": 0.9,
-      "ast_v": 4.6,
-      "stl_v": 1.2,
-      "blk_v": 1.1,
-      "fg_v": 0.8,
-      "ft_v": 0.448,
-      "to_v": 7.6
+      "pts_v": 3.9,
+      "m3_v": 0.9,
+      "reb_v": 2.8,
+      "ast_v": 1.3,
+      "stl_v": 1.4,
+      "blk_v": 0.5,
+      "fg_v": 0.391,
+      "ft_v": 3.6,
+      "to_v": 0.75
     },
     "locked": false
   },
@@ -3211,11 +3230,30 @@
     "locked": false
   },
   {
+    "Name": "Zaccharie Risacher",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 23,
+    "TotalV": -0.34,
+    "Stats": {
+      "pts_v": 8.3,
+      "m3_v": 0.9,
+      "reb_v": 4.6,
+      "ast_v": 1.2,
+      "stl_v": 1.1,
+      "blk_v": 0.8,
+      "fg_v": 0.448,
+      "ft_v": 7.6,
+      "to_v": 0.6
+    },
+    "locked": false
+  },
+  {
     "Name": "Jake LaRavia",
     "Pos": "PF",
     "Cost": 1.0,
     "G": 23,
-    "TotalV": -0.35,
+    "TotalV": -0.34,
     "Stats": {
       "pts_v": 6.2,
       "m3_v": 1.0,
@@ -3230,21 +3268,40 @@
     "locked": false
   },
   {
-    "Name": "Sam Merrill",
-    "Pos": "SG",
+    "Name": "Dillon Brooks",
+    "Pos": "SF",
     "Cost": 1.0,
-    "G": 18,
+    "G": 24,
+    "TotalV": -0.34,
+    "Stats": {
+      "pts_v": 2.2,
+      "m3_v": 3.6,
+      "reb_v": 2.3,
+      "ast_v": 0.5,
+      "stl_v": 0.1,
+      "blk_v": 0.495,
+      "fg_v": 13.6,
+      "ft_v": 0.75,
+      "to_v": 2.3
+    },
+    "locked": false
+  },
+  {
+    "Name": "Peyton Watson",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 21,
     "TotalV": -0.35,
     "Stats": {
-      "pts_v": 8.1,
-      "m3_v": 1.7,
-      "reb_v": 2.7,
-      "ast_v": 2.0,
+      "pts_v": 11.0,
+      "m3_v": 1.2,
+      "reb_v": 4.4,
+      "ast_v": 2.3,
       "stl_v": 0.9,
-      "blk_v": 0.2,
-      "fg_v": 0.41,
-      "ft_v": 6.5,
-      "to_v": 0.864
+      "blk_v": 1.4,
+      "fg_v": 0.413,
+      "ft_v": 10.1,
+      "to_v": 0.612
     },
     "locked": false
   },
@@ -3287,59 +3344,40 @@
     "locked": false
   },
   {
-    "Name": "Brandon Miller",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 20,
-    "TotalV": -0.36,
-    "Stats": {
-      "pts_v": 2.8,
-      "m3_v": 4.2,
-      "reb_v": 2.8,
-      "ast_v": 1.0,
-      "stl_v": 0.7,
-      "blk_v": 0.357,
-      "fg_v": 0.859,
-      "ft_v": 3.6,
-      "to_v": 2.7
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jonathan Kuminga",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": -0.36,
-    "Stats": {
-      "pts_v": 13.9,
-      "m3_v": 1.5,
-      "reb_v": 5.5,
-      "ast_v": 2.8,
-      "stl_v": 1.0,
-      "blk_v": 0.7,
-      "fg_v": 0.439,
-      "ft_v": 11.2,
-      "to_v": 0.656
-    },
-    "locked": false
-  },
-  {
-    "Name": "Landry Shamet",
+    "Name": "Brayden Burries",
     "Pos": "SG",
     "Cost": 1.0,
-    "G": 24,
+    "G": 26,
+    "TotalV": -0.35,
+    "Stats": {
+      "pts_v": 11.7,
+      "m3_v": 1.1,
+      "reb_v": 5.6,
+      "ast_v": 2.7,
+      "stl_v": 1.0,
+      "blk_v": 0.2,
+      "fg_v": 0.447,
+      "ft_v": 9.1,
+      "to_v": 0.756
+    },
+    "locked": false
+  },
+  {
+    "Name": "Brice Sensabaugh",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 26,
     "TotalV": -0.36,
     "Stats": {
-      "pts_v": 11.4,
-      "m3_v": 2.5,
-      "reb_v": 2.3,
-      "ast_v": 2.0,
-      "stl_v": 0.5,
-      "blk_v": 0.1,
-      "fg_v": 0.497,
-      "ft_v": 7.7,
-      "to_v": 0.795
+      "pts_v": 12.3,
+      "m3_v": 2.2,
+      "reb_v": 3.6,
+      "ast_v": 1.8,
+      "stl_v": 0.6,
+      "blk_v": 0.3,
+      "fg_v": 0.48,
+      "ft_v": 9.6,
+      "to_v": 0.806
     },
     "locked": false
   },
@@ -3366,37 +3404,18 @@
     "Name": "Andrew Wiggins",
     "Pos": "SF",
     "Cost": 1.0,
-    "G": 23,
+    "G": 24,
     "TotalV": -0.36,
     "Stats": {
-      "pts_v": 9.0,
+      "pts_v": 8.8,
       "m3_v": 1.3,
-      "reb_v": 2.9,
-      "ast_v": 1.6,
-      "stl_v": 0.7,
-      "blk_v": 0.8,
-      "fg_v": 0.425,
-      "ft_v": 7.3,
-      "to_v": 0.875
-    },
-    "locked": false
-  },
-  {
-    "Name": "Bilal Coulibaly",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.37,
-    "Stats": {
-      "pts_v": 6.7,
-      "m3_v": 0.8,
-      "reb_v": 3.9,
-      "ast_v": 0.8,
+      "reb_v": 2.8,
+      "ast_v": 1.5,
       "stl_v": 0.8,
-      "blk_v": 1.0,
-      "fg_v": 0.463,
-      "ft_v": 5.3,
-      "to_v": 0.742
+      "blk_v": 0.8,
+      "fg_v": 0.424,
+      "ft_v": 7.2,
+      "to_v": 0.875
     },
     "locked": false
   },
@@ -3416,6 +3435,25 @@
       "fg_v": 0.557,
       "ft_v": 7.8,
       "to_v": 0.768
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jaime Jaquez Jr.",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": -0.37,
+    "Stats": {
+      "pts_v": 14.8,
+      "m3_v": 1.7,
+      "reb_v": 5.0,
+      "ast_v": 3.0,
+      "stl_v": 0.6,
+      "blk_v": 0.1,
+      "fg_v": 0.478,
+      "ft_v": 11.3,
+      "to_v": 0.73
     },
     "locked": false
   },
@@ -3458,30 +3496,11 @@
     "locked": false
   },
   {
-    "Name": "Dillon Brooks",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.37,
-    "Stats": {
-      "pts_v": 2.1,
-      "m3_v": 3.6,
-      "reb_v": 2.3,
-      "ast_v": 0.5,
-      "stl_v": 0.1,
-      "blk_v": 0.49,
-      "fg_v": 13.4,
-      "ft_v": 0.736,
-      "to_v": 2.3
-    },
-    "locked": false
-  },
-  {
     "Name": "Jared McCain",
     "Pos": "SG",
     "Cost": 1.0,
     "G": 24,
-    "TotalV": -0.38,
+    "TotalV": -0.37,
     "Stats": {
       "pts_v": 14.5,
       "m3_v": 2.2,
@@ -3515,21 +3534,21 @@
     "locked": false
   },
   {
-    "Name": "Jaime Jaquez Jr.",
-    "Pos": "SF",
+    "Name": "Aaron Gordon",
+    "Pos": "PF",
     "Cost": 1.0,
-    "G": 23,
+    "G": 22,
     "TotalV": -0.38,
     "Stats": {
-      "pts_v": 14.4,
-      "m3_v": 1.6,
-      "reb_v": 5.2,
-      "ast_v": 3.0,
-      "stl_v": 0.7,
-      "blk_v": 0.1,
-      "fg_v": 0.471,
-      "ft_v": 11.2,
-      "to_v": 0.736
+      "pts_v": 10.1,
+      "m3_v": 0.9,
+      "reb_v": 4.8,
+      "ast_v": 2.4,
+      "stl_v": 0.8,
+      "blk_v": 0.5,
+      "fg_v": 0.431,
+      "ft_v": 8.2,
+      "to_v": 0.754
     },
     "locked": false
   },
@@ -3553,40 +3572,21 @@
     "locked": false
   },
   {
-    "Name": "Brayden Burries",
+    "Name": "Landry Shamet",
     "Pos": "SG",
     "Cost": 1.0,
     "G": 25,
     "TotalV": -0.39,
     "Stats": {
-      "pts_v": 11.6,
-      "m3_v": 1.1,
-      "reb_v": 5.8,
-      "ast_v": 2.6,
-      "stl_v": 0.8,
-      "blk_v": 0.2,
-      "fg_v": 0.451,
-      "ft_v": 9.0,
-      "to_v": 0.759
-    },
-    "locked": false
-  },
-  {
-    "Name": "Ryan Rollins",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.39,
-    "Stats": {
-      "pts_v": 11.2,
-      "m3_v": 1.8,
-      "reb_v": 4.3,
-      "ast_v": 4.2,
-      "stl_v": 1.1,
-      "blk_v": 0.3,
-      "fg_v": 0.386,
-      "ft_v": 10.8,
-      "to_v": 0.735
+      "pts_v": 11.1,
+      "m3_v": 2.4,
+      "reb_v": 2.2,
+      "ast_v": 1.9,
+      "stl_v": 0.6,
+      "blk_v": 0.1,
+      "fg_v": 0.479,
+      "ft_v": 7.8,
+      "to_v": 0.795
     },
     "locked": false
   },
@@ -3610,11 +3610,30 @@
     "locked": false
   },
   {
+    "Name": "Bilal Coulibaly",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": -0.39,
+    "Stats": {
+      "pts_v": 6.8,
+      "m3_v": 0.8,
+      "reb_v": 3.8,
+      "ast_v": 0.8,
+      "stl_v": 0.8,
+      "blk_v": 1.0,
+      "fg_v": 0.454,
+      "ft_v": 5.4,
+      "to_v": 0.758
+    },
+    "locked": false
+  },
+  {
     "Name": "Naji Marshall",
     "Pos": "SF",
     "Cost": 1.0,
     "G": 20,
-    "TotalV": -0.4,
+    "TotalV": -0.39,
     "Stats": {
       "pts_v": 10.0,
       "m3_v": 0.9,
@@ -3629,78 +3648,21 @@
     "locked": false
   },
   {
-    "Name": "Brice Sensabaugh",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 25,
-    "TotalV": -0.4,
-    "Stats": {
-      "pts_v": 11.4,
-      "m3_v": 2.0,
-      "reb_v": 3.4,
-      "ast_v": 1.9,
-      "stl_v": 0.6,
-      "blk_v": 0.3,
-      "fg_v": 0.464,
-      "ft_v": 9.3,
-      "to_v": 0.833
-    },
-    "locked": false
-  },
-  {
-    "Name": "Aaron Gordon",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": -0.4,
-    "Stats": {
-      "pts_v": 10.3,
-      "m3_v": 0.9,
-      "reb_v": 4.8,
-      "ast_v": 2.4,
-      "stl_v": 0.8,
-      "blk_v": 0.5,
-      "fg_v": 0.427,
-      "ft_v": 8.5,
-      "to_v": 0.754
-    },
-    "locked": false
-  },
-  {
-    "Name": "Mike Conley",
+    "Name": "Ryan Rollins",
     "Pos": "PG",
     "Cost": 1.0,
-    "G": 9,
-    "TotalV": -0.41,
+    "G": 24,
+    "TotalV": -0.4,
     "Stats": {
-      "pts_v": 9.0,
-      "m3_v": 9.8,
-      "reb_v": 5.7,
-      "ast_v": 1.6,
-      "stl_v": 1.2,
-      "blk_v": 1.6,
-      "fg_v": 0.9,
-      "ft_v": 0.1,
-      "to_v": 0.68
-    },
-    "locked": false
-  },
-  {
-    "Name": "Ryan Kalkbrenner",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": -0.41,
-    "Stats": {
-      "pts_v": 4.4,
-      "m3_v": 0.0,
-      "reb_v": 4.9,
-      "ast_v": 1.4,
-      "stl_v": 0.4,
-      "blk_v": 1.0,
-      "fg_v": 0.673,
-      "ft_v": 2.5,
-      "to_v": 0.917
+      "pts_v": 11.0,
+      "m3_v": 1.8,
+      "reb_v": 4.3,
+      "ast_v": 4.1,
+      "stl_v": 1.1,
+      "blk_v": 0.3,
+      "fg_v": 0.383,
+      "ft_v": 10.7,
+      "to_v": 0.735
     },
     "locked": false
   },
@@ -3709,7 +3671,7 @@
     "Pos": "SG",
     "Cost": 1.0,
     "G": 22,
-    "TotalV": -0.41,
+    "TotalV": -0.4,
     "Stats": {
       "pts_v": 9.8,
       "m3_v": 1.3,
@@ -3762,21 +3724,21 @@
     "locked": false
   },
   {
-    "Name": "Isaiah Stewart",
-    "Pos": "C",
+    "Name": "Mike Conley",
+    "Pos": "PG",
     "Cost": 1.0,
-    "G": 19,
+    "G": 9,
     "TotalV": -0.41,
     "Stats": {
-      "pts_v": 10.4,
-      "m3_v": 0.8,
-      "reb_v": 4.1,
-      "ast_v": 0.7,
-      "stl_v": 0.1,
-      "blk_v": 1.1,
-      "fg_v": 0.538,
-      "ft_v": 7.6,
-      "to_v": 0.818
+      "pts_v": 9.0,
+      "m3_v": 9.8,
+      "reb_v": 5.7,
+      "ast_v": 1.6,
+      "stl_v": 1.2,
+      "blk_v": 1.6,
+      "fg_v": 0.9,
+      "ft_v": 0.1,
+      "to_v": 0.68
     },
     "locked": false
   },
@@ -3804,7 +3766,7 @@
     "Pos": "C",
     "Cost": 1.0,
     "G": 13,
-    "TotalV": -0.41,
+    "TotalV": -0.42,
     "Stats": {
       "pts_v": 13.0,
       "m3_v": 7.9,
@@ -3819,40 +3781,21 @@
     "locked": false
   },
   {
-    "Name": "Kevin Porter Jr.",
-    "Pos": "SG",
+    "Name": "Isaiah Stewart",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 3,
+    "G": 20,
     "TotalV": -0.42,
     "Stats": {
-      "pts_v": 3.0,
-      "m3_v": 9.7,
-      "reb_v": 1.0,
-      "ast_v": 4.7,
-      "stl_v": 2.7,
-      "blk_v": 0.7,
-      "fg_v": 0.0,
-      "ft_v": 0.435,
-      "to_v": 7.7
-    },
-    "locked": false
-  },
-  {
-    "Name": "T.J. McConnell",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 11,
-    "TotalV": -0.42,
-    "Stats": {
-      "pts_v": 11.0,
-      "m3_v": 14.5,
-      "reb_v": 7.3,
-      "ast_v": 0.1,
-      "stl_v": 2.0,
-      "blk_v": 4.4,
-      "fg_v": 1.1,
-      "ft_v": 0.3,
-      "to_v": 0.481
+      "pts_v": 10.4,
+      "m3_v": 0.8,
+      "reb_v": 4.1,
+      "ast_v": 0.7,
+      "stl_v": 0.2,
+      "blk_v": 1.1,
+      "fg_v": 0.536,
+      "ft_v": 7.7,
+      "to_v": 0.8
     },
     "locked": false
   },
@@ -3876,25 +3819,6 @@
     "locked": false
   },
   {
-    "Name": "Jerami Grant",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 15,
-    "TotalV": -0.42,
-    "Stats": {
-      "pts_v": 10.6,
-      "m3_v": 1.7,
-      "reb_v": 1.7,
-      "ast_v": 1.8,
-      "stl_v": 0.5,
-      "blk_v": 0.9,
-      "fg_v": 0.47,
-      "ft_v": 7.8,
-      "to_v": 0.767
-    },
-    "locked": false
-  },
-  {
     "Name": "Lu Dort",
     "Pos": "SF",
     "Cost": 1.0,
@@ -3910,6 +3834,63 @@
       "fg_v": 0.396,
       "ft_v": 8.3,
       "to_v": 0.783
+    },
+    "locked": false
+  },
+  {
+    "Name": "T.J. McConnell",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 11,
+    "TotalV": -0.42,
+    "Stats": {
+      "pts_v": 11.0,
+      "m3_v": 14.5,
+      "reb_v": 7.3,
+      "ast_v": 0.1,
+      "stl_v": 2.0,
+      "blk_v": 4.4,
+      "fg_v": 1.1,
+      "ft_v": 0.3,
+      "to_v": 0.481
+    },
+    "locked": false
+  },
+  {
+    "Name": "R.J. Barrett",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 15,
+    "TotalV": -0.42,
+    "Stats": {
+      "pts_v": 1.5,
+      "m3_v": 6.2,
+      "reb_v": 4.2,
+      "ast_v": 0.4,
+      "stl_v": 0.5,
+      "blk_v": 0.476,
+      "fg_v": 0.59,
+      "ft_v": 5.2,
+      "to_v": 1.9
+    },
+    "locked": false
+  },
+  {
+    "Name": "Ryan Kalkbrenner",
+    "Pos": "C",
+    "Cost": 1.0,
+    "G": 22,
+    "TotalV": -0.43,
+    "Stats": {
+      "pts_v": 4.3,
+      "m3_v": 0.0,
+      "reb_v": 4.8,
+      "ast_v": 1.3,
+      "stl_v": 0.4,
+      "blk_v": 1.0,
+      "fg_v": 0.655,
+      "ft_v": 2.5,
+      "to_v": 0.917
     },
     "locked": false
   },
@@ -3933,40 +3914,21 @@
     "locked": false
   },
   {
-    "Name": "R.J. Barrett",
-    "Pos": "SF",
+    "Name": "Jalen Suggs",
+    "Pos": "PG",
     "Cost": 1.0,
     "G": 15,
     "TotalV": -0.43,
     "Stats": {
-      "pts_v": 1.5,
-      "m3_v": 6.2,
-      "reb_v": 4.2,
-      "ast_v": 0.4,
-      "stl_v": 0.5,
-      "blk_v": 0.476,
-      "fg_v": 0.59,
-      "ft_v": 5.2,
-      "to_v": 1.9
-    },
-    "locked": false
-  },
-  {
-    "Name": "Sidy Cissoko",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 24,
-    "TotalV": -0.43,
-    "Stats": {
-      "pts_v": 8.1,
-      "m3_v": 1.4,
-      "reb_v": 3.7,
-      "ast_v": 1.8,
-      "stl_v": 0.8,
+      "pts_v": 9.5,
+      "m3_v": 1.6,
+      "reb_v": 5.3,
+      "ast_v": 4.4,
+      "stl_v": 1.3,
       "blk_v": 0.4,
-      "fg_v": 0.414,
-      "ft_v": 6.3,
-      "to_v": 0.756
+      "fg_v": 0.362,
+      "ft_v": 9.4,
+      "to_v": 0.696
     },
     "locked": false
   },
@@ -3990,20 +3952,39 @@
     "locked": false
   },
   {
+    "Name": "Sidy Cissoko",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 25,
+    "TotalV": -0.44,
+    "Stats": {
+      "pts_v": 7.9,
+      "m3_v": 1.4,
+      "reb_v": 3.8,
+      "ast_v": 2.0,
+      "stl_v": 0.8,
+      "blk_v": 0.4,
+      "fg_v": 0.413,
+      "ft_v": 6.2,
+      "to_v": 0.745
+    },
+    "locked": false
+  },
+  {
     "Name": "Khaman Maluach",
     "Pos": "C",
     "Cost": 1.0,
-    "G": 23,
+    "G": 24,
     "TotalV": -0.44,
     "Stats": {
-      "pts_v": 7.7,
+      "pts_v": 7.4,
       "m3_v": 0.1,
       "reb_v": 6.2,
       "ast_v": 0.8,
       "stl_v": 0.4,
       "blk_v": 0.9,
-      "fg_v": 0.605,
-      "ft_v": 5.0,
+      "fg_v": 0.595,
+      "ft_v": 4.8,
       "to_v": 0.745
     },
     "locked": false
@@ -4028,6 +4009,44 @@
     "locked": false
   },
   {
+    "Name": "Kentavious Caldwell-Pope",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 26,
+    "TotalV": -0.45,
+    "Stats": {
+      "pts_v": 6.3,
+      "m3_v": 1.5,
+      "reb_v": 2.5,
+      "ast_v": 1.5,
+      "stl_v": 0.8,
+      "blk_v": 0.3,
+      "fg_v": 0.445,
+      "ft_v": 4.9,
+      "to_v": 0.846
+    },
+    "locked": false
+  },
+  {
+    "Name": "Bobby Portis",
+    "Pos": "PF",
+    "Cost": 1.0,
+    "G": 24,
+    "TotalV": -0.45,
+    "Stats": {
+      "pts_v": 7.8,
+      "m3_v": 1.4,
+      "reb_v": 5.7,
+      "ast_v": 1.1,
+      "stl_v": 0.7,
+      "blk_v": 0.3,
+      "fg_v": 0.395,
+      "ft_v": 7.4,
+      "to_v": 0.824
+    },
+    "locked": false
+  },
+  {
     "Name": "Allen Graves",
     "Pos": "PF",
     "Cost": 1.0,
@@ -4047,25 +4066,6 @@
     "locked": false
   },
   {
-    "Name": "Jalen Suggs",
-    "Pos": "PG",
-    "Cost": 1.0,
-    "G": 14,
-    "TotalV": -0.46,
-    "Stats": {
-      "pts_v": 14.0,
-      "m3_v": 8.6,
-      "reb_v": 1.4,
-      "ast_v": 5.3,
-      "stl_v": 4.4,
-      "blk_v": 1.4,
-      "fg_v": 0.4,
-      "ft_v": 0.352,
-      "to_v": 8.7
-    },
-    "locked": false
-  },
-  {
     "Name": "Aaron Nesmith",
     "Pos": "SF",
     "Cost": 1.0,
@@ -4081,44 +4081,6 @@
       "fg_v": 0.376,
       "ft_v": 9.8,
       "to_v": 0.833
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jamison Battle",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.46,
-    "Stats": {
-      "pts_v": 9.7,
-      "m3_v": 2.2,
-      "reb_v": 2.6,
-      "ast_v": 0.4,
-      "stl_v": 0.5,
-      "blk_v": 0.0,
-      "fg_v": 0.497,
-      "ft_v": 6.9,
-      "to_v": 0.824
-    },
-    "locked": false
-  },
-  {
-    "Name": "Bobby Portis",
-    "Pos": "PF",
-    "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.46,
-    "Stats": {
-      "pts_v": 7.6,
-      "m3_v": 1.3,
-      "reb_v": 5.6,
-      "ast_v": 1.2,
-      "stl_v": 0.7,
-      "blk_v": 0.3,
-      "fg_v": 0.391,
-      "ft_v": 7.3,
-      "to_v": 0.824
     },
     "locked": false
   },
@@ -4146,7 +4108,7 @@
     "Pos": "PG",
     "Cost": 1.0,
     "G": 23,
-    "TotalV": -0.47,
+    "TotalV": -0.46,
     "Stats": {
       "pts_v": 8.2,
       "m3_v": 1.0,
@@ -4161,21 +4123,78 @@
     "locked": false
   },
   {
-    "Name": "Corey Kispert",
+    "Name": "Javon Small",
+    "Pos": "PG",
+    "Cost": 1.0,
+    "G": 18,
+    "TotalV": -0.46,
+    "Stats": {
+      "pts_v": 8.6,
+      "m3_v": 1.2,
+      "reb_v": 3.0,
+      "ast_v": 4.3,
+      "stl_v": 0.6,
+      "blk_v": 0.1,
+      "fg_v": 0.411,
+      "ft_v": 7.2,
+      "to_v": 0.867
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jamison Battle",
     "Pos": "SF",
     "Cost": 1.0,
+    "G": 23,
+    "TotalV": -0.46,
+    "Stats": {
+      "pts_v": 9.7,
+      "m3_v": 2.2,
+      "reb_v": 2.6,
+      "ast_v": 0.4,
+      "stl_v": 0.5,
+      "blk_v": 0.0,
+      "fg_v": 0.497,
+      "ft_v": 6.9,
+      "to_v": 0.824
+    },
+    "locked": false
+  },
+  {
+    "Name": "Jerami Grant",
+    "Pos": "PF",
+    "Cost": 1.0,
     "G": 16,
+    "TotalV": -0.46,
+    "Stats": {
+      "pts_v": 10.4,
+      "m3_v": 1.7,
+      "reb_v": 1.7,
+      "ast_v": 1.8,
+      "stl_v": 0.4,
+      "blk_v": 0.8,
+      "fg_v": 0.456,
+      "ft_v": 7.8,
+      "to_v": 0.758
+    },
+    "locked": false
+  },
+  {
+    "Name": "Kevin Porter Jr.",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 4,
     "TotalV": -0.47,
     "Stats": {
-      "pts_v": 14.2,
-      "m3_v": 9.1,
-      "reb_v": 1.8,
-      "ast_v": 2.6,
-      "stl_v": 1.0,
-      "blk_v": 0.2,
-      "fg_v": 0.2,
-      "ft_v": 0.515,
-      "to_v": 6.3
+      "pts_v": 4.0,
+      "m3_v": 10.8,
+      "reb_v": 0.8,
+      "ast_v": 3.8,
+      "stl_v": 2.5,
+      "blk_v": 0.8,
+      "fg_v": 0.0,
+      "ft_v": 0.464,
+      "to_v": 7.0
     },
     "locked": false
   },
@@ -4199,30 +4218,11 @@
     "locked": false
   },
   {
-    "Name": "Kentavious Caldwell-Pope",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 25,
-    "TotalV": -0.48,
-    "Stats": {
-      "pts_v": 6.1,
-      "m3_v": 1.4,
-      "reb_v": 2.6,
-      "ast_v": 1.5,
-      "stl_v": 0.7,
-      "blk_v": 0.3,
-      "fg_v": 0.442,
-      "ft_v": 4.8,
-      "to_v": 0.846
-    },
-    "locked": false
-  },
-  {
     "Name": "Terrence Shannon Jr.",
     "Pos": "SG",
     "Cost": 1.0,
     "G": 22,
-    "TotalV": -0.49,
+    "TotalV": -0.48,
     "Stats": {
       "pts_v": 13.6,
       "m3_v": 1.5,
@@ -4233,25 +4233,6 @@
       "fg_v": 0.475,
       "ft_v": 9.3,
       "to_v": 0.783
-    },
-    "locked": false
-  },
-  {
-    "Name": "Moritz Wagner",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 17,
-    "TotalV": -0.49,
-    "Stats": {
-      "pts_v": 9.5,
-      "m3_v": 1.2,
-      "reb_v": 3.1,
-      "ast_v": 1.5,
-      "stl_v": 0.7,
-      "blk_v": 0.1,
-      "fg_v": 0.602,
-      "ft_v": 5.5,
-      "to_v": 0.725
     },
     "locked": false
   },
@@ -4275,21 +4256,59 @@
     "locked": false
   },
   {
-    "Name": "Norchad Omier",
-    "Pos": "PF",
+    "Name": "Moritz Wagner",
+    "Pos": "C",
     "Cost": 1.0,
-    "G": 8,
+    "G": 17,
     "TotalV": -0.49,
     "Stats": {
-      "pts_v": 8.0,
-      "m3_v": 12.8,
-      "reb_v": 3.9,
-      "ast_v": 0.3,
-      "stl_v": 5.0,
-      "blk_v": 1.3,
-      "fg_v": 0.5,
-      "ft_v": 0.3,
-      "to_v": 0.6
+      "pts_v": 9.5,
+      "m3_v": 1.2,
+      "reb_v": 3.1,
+      "ast_v": 1.5,
+      "stl_v": 0.7,
+      "blk_v": 0.1,
+      "fg_v": 0.602,
+      "ft_v": 5.5,
+      "to_v": 0.725
+    },
+    "locked": false
+  },
+  {
+    "Name": "Corey Kispert",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 17,
+    "TotalV": -0.49,
+    "Stats": {
+      "pts_v": 14.5,
+      "m3_v": 9.2,
+      "reb_v": 1.8,
+      "ast_v": 2.9,
+      "stl_v": 1.0,
+      "blk_v": 0.2,
+      "fg_v": 0.2,
+      "ft_v": 0.5,
+      "to_v": 6.5
+    },
+    "locked": false
+  },
+  {
+    "Name": "Julian Strawther",
+    "Pos": "SG",
+    "Cost": 1.0,
+    "G": 7,
+    "TotalV": -0.49,
+    "Stats": {
+      "pts_v": 7.0,
+      "m3_v": 11.1,
+      "reb_v": 1.9,
+      "ast_v": 3.6,
+      "stl_v": 2.0,
+      "blk_v": 0.3,
+      "fg_v": 0.0,
+      "ft_v": 0.417,
+      "to_v": 8.6
     },
     "locked": false
   },
@@ -4317,7 +4336,7 @@
     "Pos": "PF",
     "Cost": 1.0,
     "G": 21,
-    "TotalV": -0.49,
+    "TotalV": -0.5,
     "Stats": {
       "pts_v": 11.1,
       "m3_v": 1.4,
@@ -4328,25 +4347,6 @@
       "fg_v": 0.497,
       "ft_v": 8.3,
       "to_v": 0.789
-    },
-    "locked": false
-  },
-  {
-    "Name": "Jalen Slawson",
-    "Pos": "SF",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": -0.5,
-    "Stats": {
-      "pts_v": 13.8,
-      "m3_v": 4.4,
-      "reb_v": 0.4,
-      "ast_v": 3.3,
-      "stl_v": 1.3,
-      "blk_v": 0.8,
-      "fg_v": 0.8,
-      "ft_v": 0.508,
-      "to_v": 3.0
     },
     "locked": false
   },
@@ -4370,11 +4370,49 @@
     "locked": false
   },
   {
+    "Name": "Jalen Slawson",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 21,
+    "TotalV": -0.5,
+    "Stats": {
+      "pts_v": 13.8,
+      "m3_v": 4.4,
+      "reb_v": 0.4,
+      "ast_v": 3.3,
+      "stl_v": 1.3,
+      "blk_v": 0.8,
+      "fg_v": 0.8,
+      "ft_v": 0.508,
+      "to_v": 3.0
+    },
+    "locked": false
+  },
+  {
+    "Name": "Kris Murray",
+    "Pos": "SF",
+    "Cost": 1.0,
+    "G": 22,
+    "TotalV": -0.5,
+    "Stats": {
+      "pts_v": 4.3,
+      "m3_v": 0.5,
+      "reb_v": 2.8,
+      "ast_v": 1.3,
+      "stl_v": 1.0,
+      "blk_v": 0.5,
+      "fg_v": 0.459,
+      "ft_v": 3.9,
+      "to_v": 0.545
+    },
+    "locked": false
+  },
+  {
     "Name": "Kyle Kuzma",
     "Pos": "PF",
     "Cost": 1.0,
     "G": 23,
-    "TotalV": -0.51,
+    "TotalV": -0.5,
     "Stats": {
       "pts_v": 12.7,
       "m3_v": 1.8,
@@ -4389,59 +4427,21 @@
     "locked": false
   },
   {
-    "Name": "Ryan Conwell",
-    "Pos": "SG",
-    "Cost": 1.0,
-    "G": 21,
-    "TotalV": -0.51,
-    "Stats": {
-      "pts_v": 8.0,
-      "m3_v": 1.7,
-      "reb_v": 2.0,
-      "ast_v": 1.5,
-      "stl_v": 0.8,
-      "blk_v": 0.1,
-      "fg_v": 0.397,
-      "ft_v": 6.2,
-      "to_v": 0.879
-    },
-    "locked": false
-  },
-  {
-    "Name": "Al Horford",
-    "Pos": "C",
-    "Cost": 1.0,
-    "G": 20,
-    "TotalV": -0.52,
-    "Stats": {
-      "pts_v": 4.2,
-      "m3_v": 1.0,
-      "reb_v": 4.0,
-      "ast_v": 2.0,
-      "stl_v": 0.3,
-      "blk_v": 1.0,
-      "fg_v": 0.323,
-      "ft_v": 5.0,
-      "to_v": 0.5
-    },
-    "locked": false
-  },
-  {
-    "Name": "Noah Clowney",
+    "Name": "Pete Nance",
     "Pos": "PF",
     "Cost": 1.0,
-    "G": 23,
-    "TotalV": -0.52,
+    "G": 9,
+    "TotalV": -0.51,
     "Stats": {
-      "pts_v": 8.1,
-      "m3_v": 1.3,
-      "reb_v": 4.0,
-      "ast_v": 1.3,
-      "stl_v": 0.3,
-      "blk_v": 0.6,
-      "fg_v": 0.441,
-      "ft_v": 6.3,
-      "to_v": 0.737
+      "pts_v": 9.0,
+      "m3_v": 6.8,
+      "reb_v": 1.3,
+      "ast_v": 2.9,
+      "stl_v": 1.8,
+      "blk_v": 0.2,
+      "fg_v": 0.3,
+      "ft_v": 0.524,
+      "to_v": 4.7
     },
     "locked": false
   }
